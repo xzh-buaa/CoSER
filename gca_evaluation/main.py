@@ -37,6 +37,7 @@ parser.add_argument(
     '--actor_model',
     type=str,
     default='llama-3.1-8b',
+    # default='gpt-4o-2024-08-06',
     help='Name of the model to use for role-playing'
 )
 parser.add_argument(

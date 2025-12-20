@@ -226,3 +226,51 @@
 2025-12-19 18:28:45,487 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o-2024-08-06
 2025-12-19 18:28:45,487 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
 2025-12-19 18:28:45,488 - utils - ERROR - Number of input tokens: 1892
+2025-12-20 20:24:00,657 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-20 20:24:00,657 - utils - ERROR - Error in get_response: Error code: 403 - {'error': {'message': 'This token has no access to model: llama-3.1-8b (request id: 20251220202400429655209atRQhSw8)', 'message_zh': '该令牌无权访问模型: llama-3.1-8b', 'type': 'new_api_error'}} from model llama-3.1-8b
+2025-12-20 20:24:00,657 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-20 20:24:00,846 - utils - ERROR - Number of input tokens: 1907
+2025-12-20 20:24:02,364 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-20 20:24:02,364 - utils - ERROR - Error in get_response: Error code: 403 - {'error': {'message': 'This token has no access to model: llama-3.1-8b (request id: 20251220202402132398605Xj5o2O6J)', 'message_zh': '该令牌无权访问模型: llama-3.1-8b', 'type': 'new_api_error'}} from model llama-3.1-8b
+2025-12-20 20:24:02,364 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-20 20:24:02,366 - utils - ERROR - Number of input tokens: 1907
+2025-12-20 20:24:03,817 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-20 20:24:03,817 - utils - ERROR - Error in get_response: Error code: 403 - {'error': {'message': 'This token has no access to model: llama-3.1-8b (request id: 202512202024035953679200J3vhwLK)', 'message_zh': '该令牌无权访问模型: llama-3.1-8b', 'type': 'new_api_error'}} from model llama-3.1-8b
+2025-12-20 20:24:03,818 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-20 20:24:03,819 - utils - ERROR - Number of input tokens: 1907
+2025-12-20 20:24:05,249 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-20 20:24:05,249 - utils - ERROR - Error in get_response: Error code: 403 - {'error': {'message': 'This token has no access to model: llama-3.1-8b (request id: 2025122020240528872767MmIzN5q5)', 'message_zh': '该令牌无权访问模型: llama-3.1-8b', 'type': 'new_api_error'}} from model llama-3.1-8b
+2025-12-20 20:24:05,249 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-20 20:24:05,250 - utils - ERROR - Number of input tokens: 1907
+2025-12-20 20:24:06,777 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-20 20:24:06,777 - utils - ERROR - Error in get_response: Error code: 403 - {'error': {'message': 'This token has no access to model: llama-3.1-8b (request id: 20251220202406537548577YOo2JQ62)', 'message_zh': '该令牌无权访问模型: llama-3.1-8b', 'type': 'new_api_error'}} from model llama-3.1-8b
+2025-12-20 20:24:06,777 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-20 20:24:06,778 - utils - ERROR - Number of input tokens: 1907
+2025-12-20 20:24:08,279 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-20 20:24:08,279 - utils - ERROR - Error in get_response: Error code: 403 - {'error': {'message': 'This token has no access to model: llama-3.1-8b (request id: 2025122020240856191993sg8PuL8o)', 'message_zh': '该令牌无权访问模型: llama-3.1-8b', 'type': 'new_api_error'}} from model llama-3.1-8b
+2025-12-20 20:24:08,279 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-20 20:24:08,280 - utils - ERROR - Number of input tokens: 1907
+2025-12-20 20:24:10,462 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-20 20:24:10,462 - utils - ERROR - Error in get_response: Error code: 403 - {'error': {'message': 'This token has no access to model: llama-3.1-8b (request id: 202512202024095648712890fWQQvL7)', 'message_zh': '该令牌无权访问模型: llama-3.1-8b', 'type': 'new_api_error'}} from model llama-3.1-8b
+2025-12-20 20:24:10,462 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-20 20:24:10,463 - utils - ERROR - Number of input tokens: 1907
+2025-12-20 20:24:11,992 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-20 20:24:11,992 - utils - ERROR - Error in get_response: Error code: 403 - {'error': {'message': 'This token has no access to model: llama-3.1-8b (request id: 20251220202411734518748OS0uSsl9)', 'message_zh': '该令牌无权访问模型: llama-3.1-8b', 'type': 'new_api_error'}} from model llama-3.1-8b
+2025-12-20 20:24:11,992 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-20 20:24:11,993 - utils - ERROR - Number of input tokens: 1907

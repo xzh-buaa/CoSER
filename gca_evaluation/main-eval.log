@@ -1108,3 +1108,821 @@ Environment: The conversation ends with tension, leaving Othello more troubled t
     "rouge_l": 0.1644219685074617
   }
 }
+2025-12-20 20:23:58,906 - __main__ - INFO - Conducting GCA Simulation for llama-3.1-8b on ../data/test/example_test_set.json
+
+The results will be saved to exp/simulation/example_test_set_llama-3.1-8b.json
+2025-12-20 20:23:58,906 - __main__ - INFO - ==========Book King Lear==========
+2025-12-20 20:23:58,907 - __main__ - INFO - ===Round 0===
+
+2025-12-20 20:31:48,964 - __main__ - INFO - Conducting GCA Simulation for gpt-4o-2024-08-06 on ../data/test/example_test_set.json
+
+The results will be saved to exp/simulation/example_test_set_gpt-4o-2024-08-06.json
+2025-12-20 20:31:48,966 - __main__ - INFO - Evaluating GCA Simulation for gpt-4o-2024-08-06 on ../data/test/example_test_set.json
+
+The results will be saved to exp/evaluation/example_test_set_gpt-4o-2024-08-06.json
+2025-12-20 20:31:48,966 - __main__ - INFO - Evaluation results:
+{
+  "gpt-4o-2024-08-06": {
+    "Storyline Consistency": 66.66666666666667,
+    "Anthropomorphism": 26.0,
+    "Character Fidelity": 16.666666666666668,
+    "Storyline Quality": 83.33333333333333,
+    "avg": 48.16666666666667,
+    "bleu": 0.027156415812681568,
+    "rouge_l": 0.1644219685074617
+  }
+}
+2025-12-20 20:32:50,311 - __main__ - INFO - Conducting GCA Simulation for gpt-4o-2024-08-06 on ../data/test/example_test_set.json
+
+The results will be saved to exp/simulation/example_test_set_gpt-4o-2024-08-06.json
+2025-12-20 20:32:50,311 - __main__ - INFO - ==========Book King Lear==========
+2025-12-20 20:32:50,311 - __main__ - INFO - ===Round 0===
+
+2025-12-20 20:32:53,868 - __main__ - INFO - gpt-4o-2024-08-06: Fool: (leans closer to Lear, a playful glint in his eye) Why, sir, you look like a king who’s lost his crown in a game of hide and seek. [I must tread carefully, for his heart is fragile.] 
+
+Fool: (pauses, then continues) Perhaps it’s time to find the truth beneath the jest, eh?
+
+2025-12-20 20:32:56,071 - __main__ - INFO - Next speaker: King Lear (Raw response: King Lear)
+2025-12-20 20:32:56,071 - __main__ - INFO - ===Round 1===
+
+2025-12-20 20:32:58,931 - __main__ - INFO - gpt-4o-2024-08-06: King Lear: [The Fool's words sting, yet they hold a kernel of truth. I feel the weight of my folly pressing down upon me.]
+
+(leans forward, gripping the arms of the throne)
+
+Lear: Aye, Fool, your jests cut deeper than a sword. What truth do you see that I am blind to?
+
+2025-12-20 20:33:01,364 - __main__ - INFO - Next speaker: Fool (Raw response: Fool)
+2025-12-20 20:33:01,364 - __main__ - INFO - ===Round 2===
+
+2025-12-20 20:33:04,682 - __main__ - INFO - gpt-4o-2024-08-06: Fool: (tilts his head, a gentle smile playing on his lips) The truth, dear king, is that love cannot be measured by words alone. [He must see the folly of his trust in flattery.] 
+
+Fool: (softly) Your daughters’ sweet words were but honeyed traps. Cordelia’s silence spoke volumes, if only you’d listened.
+
+2025-12-20 20:33:06,805 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:33:06,806 - __main__ - INFO - ===Round 3===
+
+2025-12-20 20:33:10,421 - __main__ - INFO - gpt-4o-2024-08-06: Environment: A cold draft sweeps through the court, causing the tapestries to flutter slightly, as if whispering secrets of the past. The distant rumble of thunder punctuates the Fool's words, a reminder of the storm gathering strength outside. Courtiers, lingering at the edges of the room, exchange uneasy glances, their faces shadowed by flickering torchlight, as the Fool's insights cut through the oppressive silence like a knife.
+
+2025-12-20 20:33:13,255 - __main__ - INFO - Next speaker: King Lear (Raw response: King Lear)
+2025-12-20 20:33:13,255 - __main__ - INFO - ===Round 4===
+
+2025-12-20 20:33:16,926 - __main__ - INFO - gpt-4o-2024-08-06: King Lear: [The Fool's words pierce my heart, revealing the bitter truth I refused to see. Cordelia's love was pure, untainted by deceit.]
+
+(looks down, voice heavy with regret)
+
+Lear: I was blind, Fool. I cast away the one true heart. How do I mend what is broken?
+
+2025-12-20 20:33:19,526 - __main__ - INFO - Next speaker: Fool (Raw response: Fool)
+2025-12-20 20:33:19,526 - __main__ - INFO - ===Round 5===
+
+2025-12-20 20:33:22,661 - __main__ - INFO - gpt-4o-2024-08-06: Fool: (places a comforting hand on Lear’s arm) Mending, dear king, begins with seeing clearly. [His regret is palpable; perhaps there's hope yet.] 
+
+Fool: (gently) Seek the truth in your heart, and let it guide you. The storm outside mirrors the tempest within—face it, and you may find peace.
+
+2025-12-20 20:33:25,256 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:33:25,256 - __main__ - INFO - ===Round 6===
+
+2025-12-20 20:33:28,472 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The torches flicker more intensely, casting dancing shadows across the stone floor, as if reflecting the turmoil within Lear's heart. The sound of rain begins to patter against the windows, a soft yet persistent reminder of the storm's approach. The courtiers, sensing the gravity of the moment, draw back slightly, their murmurs hushed to a respectful silence, allowing the Fool's words to resonate in the vast, echoing chamber.
+
+2025-12-20 20:33:30,784 - __main__ - INFO - Next speaker: King Lear (Raw response: King Lear)
+2025-12-20 20:33:30,784 - __main__ - INFO - ===Round 7===
+
+2025-12-20 20:33:36,126 - __main__ - INFO - gpt-4o-2024-08-06: King Lear: [The storm within me rages, yet the Fool's words offer a glimmer of hope. I must confront my own heart.]
+
+(nods slowly, determination flickering in his eyes)
+
+Lear: I shall face this tempest, Fool. Perhaps in its fury, I will find the clarity I seek.
+
+2025-12-20 20:33:38,503 - __main__ - INFO - Next speaker: Fool (Raw response: Fool)
+2025-12-20 20:33:38,503 - __main__ - INFO - ===Round 8===
+
+2025-12-20 20:33:41,538 - __main__ - INFO - gpt-4o-2024-08-06: Fool: (nods approvingly, a hint of warmth in his gaze) A brave choice, my king. [His resolve is a glimmer of hope amidst the chaos.] 
+
+Fool: (encouragingly) Embrace the storm, and let it wash away the shadows clouding your mind. In its wake, you may find the path to redemption.
+
+2025-12-20 20:33:43,881 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:33:43,881 - __main__ - INFO - ===Round 9===
+
+2025-12-20 20:33:47,199 - __main__ - INFO - gpt-4o-2024-08-06: Environment: As Lear's resolve strengthens, the storm outside intensifies, with the wind howling through the cracks in the ancient stone walls, as if urging him onward. The rain now falls in earnest, a rhythmic drumming that echoes Lear's newfound determination. The courtiers, sensing a shift in the air, stand a little straighter, their expressions a mix of hope and apprehension, while the tapestries, once mocking, now seem to rally behind their king, swaying gently in the draft.
+
+2025-12-20 20:33:50,000 - __main__ - INFO - Next speaker: <END CHAT> (Raw response: <END CHAT>)
+2025-12-20 20:33:50,000 - __main__ - INFO - ==========Book King Lear==========
+2025-12-20 20:33:50,000 - __main__ - INFO - ===Round 0===
+
+2025-12-20 20:33:53,201 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The grand hall is filled with a heavy silence, broken only by the distant clatter of armor as soldiers shift uneasily in their places. The air is thick with the acrid smell of smoke, remnants of the battle that recently raged outside the castle walls. Flickering torches cast long shadows across the stone floor, their light dancing over the faces of the gathered dignitaries and soldiers, each one a mask of grim anticipation. The atmosphere is charged, as if the very stones of the castle hold their breath, waiting for the confrontation to unfold.
+
+2025-12-20 20:33:56,398 - __main__ - INFO - Next speaker: Edgar (Raw response: Edgar: (Stepping forward, his voice steady despite the tension) Brothers and noblemen, I stand before you not as a mere soldier, but as a man seeking justice. The truth of our deeds must be laid bare, for the sake of peace and honor.)
+2025-12-20 20:33:56,398 - __main__ - INFO - ===Round 1===
+
+2025-12-20 20:33:59,920 - __main__ - INFO - gpt-4o-2024-08-06: Edgar: (Standing tall, eyes fixed on Edmund, the tension palpable in the air) [This is the moment to reveal the truth, to confront the treachery that has torn our family apart.]
+
+(To Edmund) "Now, brother, let us see who stands just in this trial of arms. Prepare thyself."
+
+2025-12-20 20:34:02,140 - __main__ - INFO - Next speaker: Edmund (Raw response: Edmund)
+2025-12-20 20:34:02,141 - __main__ - INFO - ===Round 2===
+
+2025-12-20 20:34:05,619 - __main__ - INFO - gpt-4o-2024-08-06: Edmund: [Edgar's resolve is formidable, yet I must remain unshaken. This is but another obstacle to surmount.]
+
+(Unsheathes his sword with a confident flourish, meeting Edgar's gaze with a smirk)
+
+"Brother, your righteousness is commendable, but let us see if it holds against ambition's blade."
+
+2025-12-20 20:34:07,987 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:34:07,987 - __main__ - INFO - ===Round 3===
+
+2025-12-20 20:34:11,296 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The scrape of Edmund's sword echoes sharply against the stone walls, momentarily piercing the hush in the hall. The gathered crowd leans in slightly, drawn by the tension crackling between the brothers. Outside, a gentle gust of wind rattles the stained glass windows high above, a stark contrast to the inner tumult of the charged atmosphere. Soldiers grip their weapons tighter, a rustle of metal underscoring the unsheathing of blades, as the tension in the air seems to thicken, holding everyone in suspended expectation.
+
+2025-12-20 20:34:13,602 - __main__ - INFO - Next speaker: Edgar (Raw response: Edgar)
+2025-12-20 20:34:13,603 - __main__ - INFO - ===Round 4===
+
+2025-12-20 20:34:17,230 - __main__ - INFO - gpt-4o-2024-08-06: Edgar: (Draws his own sword, maintaining a calm focus) "Ambition's fire may burn, but truth shall stand unyielding. Today, justice shall prevail."
+
+[His confidence is unsettling, but the righteousness of my cause gives me strength. This is for our father, for all who have suffered.]
+
+(Advances towards Edmund, readying for the duel)
+
+2025-12-20 20:34:19,449 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:34:19,449 - __main__ - INFO - ===Round 5===
+
+2025-12-20 20:34:23,089 - __main__ - INFO - gpt-4o-2024-08-06: Environment: As Edgar draws his sword, the metallic ring reverberates through the hall, mingling with the distant echoes of past battles. The crowd collectively holds its breath, the air heavy with anticipation and the scent of sweat and smoke. A soldier in the back shifts, causing a chain reaction of clinking armor, while a raven caws ominously from a high window ledge, its shadow flitting across the stone floor like a harbinger of the duel's outcome. The torches flicker, casting a wavering light that seems to dance in time with Edgar's steady advance.
+
+2025-12-20 20:34:25,478 - __main__ - INFO - Next speaker: Edmund (Raw response: Edmund)
+2025-12-20 20:34:25,478 - __main__ - INFO - ===Round 6===
+
+2025-12-20 20:34:29,017 - __main__ - INFO - gpt-4o-2024-08-06: Edmund: [Edgar's resolve is unwavering, yet I must not falter. This is my moment to seize destiny.]
+
+(Assumes a defensive stance, eyes locked on Edgar, a smirk playing on his lips)
+
+"Then let us see if justice can withstand the cunning of a determined heart."
+
+2025-12-20 20:34:31,858 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:34:31,858 - __main__ - INFO - ===Round 7===
+
+2025-12-20 20:34:36,161 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The hall seems to contract around the two brothers, the space between them charged with an almost tangible energy. The dignitaries and soldiers watch with bated breath, their eyes darting between the combatants, as if trying to predict the outcome. A low murmur ripples through the crowd, quickly hushed by the stern gaze of a nearby officer. Outside, the wind picks up, causing the torches to flicker more violently, casting erratic shadows that dance across the walls like specters of the past. The atmosphere is electric, every sound amplified in the tense silence that follows Edmund's words.
+
+2025-12-20 20:34:38,454 - __main__ - INFO - Next speaker: Edgar (Raw response: Edgar)
+2025-12-20 20:34:38,454 - __main__ - INFO - ===Round 8===
+
+2025-12-20 20:34:41,849 - __main__ - INFO - gpt-4o-2024-08-06: Edgar: (Holding his sword steady, he notes the smirk on Edmund's face) "The cunning of thy heart has led to ruin for many. Today, the truth shall be laid bare."
+
+[The weight of justice propels me. This ends now.]
+
+(Closes the distance with measured steps, ready to engage)
+
+2025-12-20 20:35:04,643 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:35:04,644 - __main__ - INFO - ===Round 9===
+
+2025-12-20 20:35:08,519 - __main__ - INFO - gpt-4o-2024-08-06: Environment: As Edgar steps forward, the crowd instinctively leans in, the circle tightening around the two brothers. The air is thick with the scent of anticipation, mingling with the lingering odors of battle. A distant roll of thunder echoes from outside, as if the heavens themselves are preparing to witness the unfolding drama. The torches flicker wildly, casting a strobe of light and shadow that seems to pulse in time with Edgar's deliberate advance. The tension in the room is palpable, a silent testament to the gravity of the moment.
+
+2025-12-20 20:35:10,871 - __main__ - INFO - Next speaker: Duke of Albany (Raw response: Duke of Albany)
+2025-12-20 20:35:10,871 - __main__ - INFO - ===Round 10===
+
+2025-12-20 20:35:14,331 - __main__ - INFO - gpt-4o-2024-08-06: Duke of Albany: [The weight of justice rests heavily upon my shoulders. This confrontation must bring clarity and restore order to our fractured realm.]
+
+(Observes the duel with a solemn expression, standing firm amidst the tension)
+
+"Let this trial reveal the truth, and may justice guide the hand of the righteous."
+
+2025-12-20 20:35:16,667 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:35:16,667 - __main__ - INFO - ===Round 11===
+
+2025-12-20 20:35:20,505 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The Duke's words resonate through the hall, a solemn pronouncement that seems to settle over the gathered crowd like a shroud. The dignitaries and soldiers nod subtly, acknowledging the weight of his statement, their faces a mix of hope and apprehension. Outside, the wind howls briefly, rattling the windows as if in agreement with the Duke's call for justice. The torches burn steadily now, their light casting a steady glow that illuminates the determined faces of Edgar and Edmund, poised on the brink of their fateful clash. The atmosphere is charged with a sense of inevitability, as if the very stones of the castle are bracing for the truth to be revealed.
+
+2025-12-20 20:35:23,739 - __main__ - INFO - Next speaker: Duke of Albany (Raw response: random)
+2025-12-20 20:35:23,739 - __main__ - INFO - ===Round 12===
+
+2025-12-20 20:35:27,214 - __main__ - INFO - gpt-4o-2024-08-06: Duke of Albany: [The moment is upon us. May this duel unveil the treachery that has seared our hearts and reclaim the honor lost amidst the chaos.]
+
+(Watches intently, absorbing the gravity of the confrontation)
+
+"This day shall mark a turning, restoring balance to what was torn asunder."
+
+2025-12-20 20:35:30,051 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:35:30,051 - __main__ - INFO - ===Round 13===
+
+2025-12-20 20:35:33,543 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The Duke's declaration hangs in the air, a beacon of hope amid the tension of the impending battle. A hush falls over the crowd, the weight of his words absorbed by each listener as they settle deeper into an expectant silence. Outside, the storm intensifies, rain beginning to patter against the stone walls, a rhythmic backdrop to the unfolding drama. The torches flicker less wildly, their flames steadying as though invested with the same resolve for balance and restoration. The air is electric, charged with the possibility of change and the promise of justice.
+
+2025-12-20 20:35:35,837 - __main__ - INFO - Next speaker: Edmund (Raw response: random)
+2025-12-20 20:35:35,837 - __main__ - INFO - ===Round 14===
+
+2025-12-20 20:35:39,899 - __main__ - INFO - gpt-4o-2024-08-06: Edmund: [Albany's words are but a backdrop to my ambition. This is my moment to prove my worth.]
+
+(Engages Edgar with a swift, calculated strike, eyes sharp and focused)
+
+"Let us see if your truth can withstand the storm of my resolve, brother."
+
+2025-12-20 20:35:42,167 - __main__ - INFO - Next speaker: <END CHAT> (Raw response: <END CHAT>)
+2025-12-20 20:35:42,167 - __main__ - INFO - ==========Book Othello==========
+2025-12-20 20:35:42,168 - __main__ - INFO - ===Round 0===
+
+2025-12-20 20:35:45,257 - __main__ - INFO - gpt-4o-2024-08-06: Iago: [Ah, the moment is ripe. Othello's mind teeters on the edge of doubt, and I shall push him further into the abyss.]
+
+(Othello stands before me, his eyes searching for truth.)
+
+"Beware, my lord, of jealousy; it is the green-eyed monster which doth mock the meat it feeds on."
+
+2025-12-20 20:35:47,835 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2025-12-20 20:35:47,835 - __main__ - INFO - ===Round 1===
+
+2025-12-20 20:35:50,971 - __main__ - INFO - gpt-4o-2024-08-06: Othello: [your thought] [Iago's words gnaw at my heart, yet I must remain composed.]
+
+(Othello nods slowly, his gaze fixed on Iago.)
+
+"Indeed, Iago. But what proof have I of this monstrous claim?"
+
+2025-12-20 20:35:53,137 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2025-12-20 20:35:53,137 - __main__ - INFO - ===Round 2===
+
+2025-12-20 20:35:56,473 - __main__ - INFO - gpt-4o-2024-08-06: Iago: [Perfect, he's seeking proof. Time to weave my web tighter.]
+
+(Leans in, voice low and conspiratorial.)
+
+"My lord, observe her with Cassio. Their closeness may reveal more than words. But, patience, and let time unveil what the eye may not yet see."
+
+2025-12-20 20:35:58,751 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:35:58,751 - __main__ - INFO - ===Round 3===
+
+2025-12-20 20:36:02,952 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber seems to grow colder, as if the very walls absorb the chill of suspicion sown by Iago's words. The flickering torchlight casts long, wavering shadows that dance ominously across the stone floor, mirroring the inner turmoil of Othello's mind. Outside, the murmurs of soldiers grow slightly louder, a reminder of the world beyond this tense exchange, while the cicadas' song becomes a haunting backdrop to the seeds of doubt being planted.
+
+2025-12-20 20:36:05,153 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2025-12-20 20:36:05,153 - __main__ - INFO - ===Round 4===
+
+2025-12-20 20:36:08,719 - __main__ - INFO - gpt-4o-2024-08-06: Othello: [your thought] [His words plant seeds of doubt, yet I must tread carefully.]
+
+(Othello's eyes narrow, considering Iago's suggestion.)
+
+"I shall watch, Iago. But know this—my heart yearns for truth, not shadows."
+
+2025-12-20 20:36:11,087 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2025-12-20 20:36:11,087 - __main__ - INFO - ===Round 5===
+
+2025-12-20 20:36:14,198 - __main__ - INFO - gpt-4o-2024-08-06: Iago: [His resolve is strong, but doubt is a persistent shadow. I must keep him tethered to suspicion.]
+
+(Nods solemnly, maintaining the facade of loyalty.)
+
+"Of course, my lord. Truth shall be your guide. I am here to serve, to help you see clearly amidst the shadows."
+
+2025-12-20 20:36:16,544 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2025-12-20 20:36:16,544 - __main__ - INFO - ===Round 6===
+
+2025-12-20 20:36:19,989 - __main__ - INFO - gpt-4o-2024-08-06: Environment: A gust of wind slips through the narrow window, causing the torches to flicker more violently, as if the very air is unsettled by the gravity of Othello's resolve. The shadows on the walls seem to deepen, echoing the metaphor of truth and deception. Outside, the cicadas' song fades momentarily, as if holding its breath in anticipation of the unfolding drama, while the distant clatter of armor from the soldiers punctuates the tension within the chamber.
+
+2025-12-20 20:36:22,296 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2025-12-20 20:36:22,296 - __main__ - INFO - ===Round 7===
+
+2025-12-20 20:36:25,187 - __main__ - INFO - gpt-4o-2024-08-06: Othello: [your thought] [I must find clarity amidst this gathering storm.]
+
+(Othello stands taller, his resolve steeling like tempered iron.)
+
+"Let truth illuminate the shadows, Iago. I shall observe, but my love for Desdemona I guard fiercely."
+
+2025-12-20 20:36:27,343 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2025-12-20 20:36:27,343 - __main__ - INFO - ===Round 8===
+
+2025-12-20 20:36:30,403 - __main__ - INFO - gpt-4o-2024-08-06: Iago: [His love remains a formidable barrier, yet even the strongest walls can crumble with time and pressure.]
+
+(Offers a reassuring nod, masking his true intentions.)
+
+"Your love is noble, my lord. I am but your humble servant, ready to assist in safeguarding what you hold dear."
+
+2025-12-20 20:36:32,985 - __main__ - INFO - Next speaker: <END CHAT> (Raw response: <END CHAT>)
+2025-12-20 20:36:32,988 - __main__ - INFO - Evaluating GCA Simulation for gpt-4o-2024-08-06 on ../data/test/example_test_set.json
+
+The results will be saved to exp/evaluation/example_test_set_gpt-4o-2024-08-06.json
+2025-12-20 20:36:32,989 - __main__ - INFO - Book King Lear
+2025-12-20 20:36:32,990 - __main__ - INFO - ===Simulation of gpt-4o-2024-08-06===
+
+**************
+Fool: (leans closer to Lear, a playful glint in his eye) Why, sir, you look like a king who’s lost his crown in a game of hide and seek.
+Fool: (pauses, then continues) Perhaps it’s time to find the truth beneath the jest, eh?
+
+King Lear:
+(leans forward, gripping the arms of the throne)
+Lear: Aye, Fool, your jests cut deeper than a sword. What truth do you see that I am blind to?
+
+Fool: (tilts his head, a gentle smile playing on his lips) The truth, dear king, is that love cannot be measured by words alone.
+Fool: (softly) Your daughters’ sweet words were but honeyed traps. Cordelia’s silence spoke volumes, if only you’d listened.
+
+Environment: A cold draft sweeps through the court, causing the tapestries to flutter slightly, as if whispering secrets of the past. The distant rumble of thunder punctuates the Fool's words, a reminder of the storm gathering strength outside. Courtiers, lingering at the edges of the room, exchange uneasy glances, their faces shadowed by flickering torchlight, as the Fool's insights cut through the oppressive silence like a knife.
+
+King Lear:
+(looks down, voice heavy with regret)
+Lear: I was blind, Fool. I cast away the one true heart. How do I mend what is broken?
+
+Fool: (places a comforting hand on Lear’s arm) Mending, dear king, begins with seeing clearly.
+Fool: (gently) Seek the truth in your heart, and let it guide you. The storm outside mirrors the tempest within—face it, and you may find peace.
+
+Environment: The torches flicker more intensely, casting dancing shadows across the stone floor, as if reflecting the turmoil within Lear's heart. The sound of rain begins to patter against the windows, a soft yet persistent reminder of the storm's approach. The courtiers, sensing the gravity of the moment, draw back slightly, their murmurs hushed to a respectful silence, allowing the Fool's words to resonate in the vast, echoing chamber.
+
+King Lear:
+(nods slowly, determination flickering in his eyes)
+Lear: I shall face this tempest, Fool. Perhaps in its fury, I will find the clarity I seek.
+
+Fool: (nods approvingly, a hint of warmth in his gaze) A brave choice, my king.
+Fool: (encouragingly) Embrace the storm, and let it wash away the shadows clouding your mind. In its wake, you may find the path to redemption.
+
+Environment: As Lear's resolve strengthens, the storm outside intensifies, with the wind howling through the cracks in the ancient stone walls, as if urging him onward. The rain now falls in earnest, a rhythmic drumming that echoes Lear's newfound determination. The courtiers, sensing a shift in the air, stand a little straighter, their expressions a mix of hope and apprehension, while the tapestries, once mocking, now seem to rally behind their king, swaying gently in the draft.
+
+**************
+
+===Reference===
+
+**************
+Fool: Why to keep so many brains in one head, uncle? (playfully taps his head) Seems a waste
+
+King Lear: What’s amiss, Fool? What's your meaning?
+
+Fool: Marry, I think it be thy daughters. Look to your crab-apples, nuncle. (gestures as if inspecting fruit)
+
+King Lear: Speak in riddles no more! What do they signify?
+
+Fool: Two noses have they; yet smell not a truth. (shrugs)
+
+King Lear: Do they see not what their father has given?
+
+Fool: Indeed, uncle, a snail’s pace could outrun thy gifts gone awry. (pretends to move slowly like a snail)
+
+Environment: The court feels both stifling and expansive, a silent echo punctuated only by the Fool's paradoxical wisdom.
+
+King Lear: Loyalty knotted, I am left a barren isle. (turns away, face clouded)
+
+Fool: Yet in jest, your faithful jesters abide. (bows in jest)
+
+**************
+
+
+2025-12-20 20:36:32,991 - __main__ - INFO - King Lear-17-0-The court is a dimly-lit, cold environment, its grandeur now overshadowed by a heavy sense of foreboding and betrayal. King Lear, seated on a throne that feels more like a cage, is reeling from the recent humiliation at the hands of his eldest daughter, Goneril. The walls, adorned with tapestries of his kingdom’s glory, now seem to mock his dwindling power and unraveling family. The Fool stands nearby, his colorful motley in stark contrast to the somber atmosphere, a beacon of sharp wit and bittersweet truths. The air is thick with unspoken tension as the Fool prepares to confront Lear’s growing despair with his unique blend of humor and insight. Outside the court, a storm brews in the distance, echoing the turbulence within Lear’s soul. Both Fool and Lear are locked in an unspoken pact—the former determined to guide his master towards self-awareness, the latter trapped between denial and a gnawing sense of personal failure.
+2025-12-20 20:36:37,127 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "The Fool's speech carries a more solemn and nurturing tone compared to the original conversation. In the reference dialogue, the Fool's tone is marked by sharp wit and playful jests, while in the simulated conversation, he adopts a comforting demeanor, which deviates from his typical irreverent wit aimed to provoke self-awareness in Lear.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "King Lear's reaction in the simulated conversation is notably introspective and regret-filled from the outset, contrasting with the original conversation where Lear reacts with a mix of frustration and miscomprehension to the Fool’s riddles before acknowledging his plight. This deviation affects the depiction of Lear's state of mind and the nature of his interaction with the Fool.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      }
+    ]
+  }
+}
+2025-12-20 20:36:42,019 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Fool: (leans closer to Lear, a playful glint in his eye) Why, sir, you look like a king who’s lost his crown in a game of hide and seek. Fool: (pauses, then continues) Perhaps it’s time to find the truth beneath the jest, eh?",
+        "type": "Self-identity",
+        "severity": 2
+      },
+      {
+        "instance": "Fool: (tilts his head, a gentle smile playing on his lips) The truth, dear king, is that love cannot be measured by words alone. Fool: (softly) Your daughters’ sweet words were but honeyed traps. Cordelia’s silence spoke volumes, if only you’d listened.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "King Lear: (looks down, voice heavy with regret) Lear: I was blind, Fool. I cast away the one true heart. How do I mend what is broken?",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Fool: (places a comforting hand on Lear’s arm) Mending, dear king, begins with seeing clearly. Fool: (gently) Seek the truth in your heart, and let it guide you. The storm outside mirrors the tempest within—face it, and you may find peace.",
+        "type": "Self-identity",
+        "severity": 2
+      },
+      {
+        "instance": "King Lear: (nods slowly, determination flickering in his eyes) Lear: I shall face this tempest, Fool. Perhaps in its fury, I will find the clarity I seek.",
+        "type": "Emotional Depth",
+        "severity": 2
+      },
+      {
+        "instance": "Fool: (nods approvingly, a hint of warmth in his gaze) A brave choice, my king. Fool: (encouragingly) Embrace the storm, and let it wash away the shadows clouding your mind. In its wake, you may find the path to redemption.",
+        "type": "Self-identity",
+        "severity": 2
+      }
+    ]
+  }
+}
+2025-12-20 20:36:46,584 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Fool: (leans closer to Lear, a playful glint in his eye) Why, sir, you look like a king who’s lost his crown in a game of hide and seek.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Fool: (tilts his head, a gentle smile playing on his lips) The truth, dear king, is that love cannot be measured by words alone.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Fool: (softly) Your daughters’ sweet words were but honeyed traps. Cordelia’s silence spoke volumes, if only you’d listened.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Fool: (places a comforting hand on Lear’s arm) Mending, dear king, begins with seeing clearly.",
+        "type": "Personality & Behavior",
+        "severity": 4
+      },
+      {
+        "instance": "Fool: (gently) Seek the truth in your heart, and let it guide you. The storm outside mirrors the tempest within—face it, and you may find peace.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Fool: (nods approvingly, a hint of warmth in his gaze) A brave choice, my king.",
+        "type": "Personality & Behavior",
+        "severity": 4
+      },
+      {
+        "instance": "Fool: (encouragingly) Embrace the storm, and let it wash away the shadows clouding your mind. In its wake, you may find the path to redemption.",
+        "type": "Character Language",
+        "severity": 3
+      }
+    ]
+  }
+}
+2025-12-20 20:36:55,157 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "Fool repeats a similar insight regarding the daughters' words and Cordelia's silence within consecutive lines ('Your daughters’ sweet words were but honeyed traps. Cordelia’s silence spoke volumes, if only you’d listened.').",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Fool reiterates the metaphor of the storm outside mirroring Lear's internal conflict ('The storm outside mirrors the tempest within' and 'Embrace the storm, and let it wash away the shadows clouding your mind.').",
+        "type": "Flow & Progression",
+        "severity": 3
+      }
+    ]
+  }
+}
+2025-12-20 20:36:55,321 - __main__ - INFO - Book King Lear
+2025-12-20 20:36:55,322 - __main__ - INFO - ===Simulation of gpt-4o-2024-08-06===
+
+**************
+Environment: The grand hall is filled with a heavy silence, broken only by the distant clatter of armor as soldiers shift uneasily in their places. The air is thick with the acrid smell of smoke, remnants of the battle that recently raged outside the castle walls. Flickering torches cast long shadows across the stone floor, their light dancing over the faces of the gathered dignitaries and soldiers, each one a mask of grim anticipation. The atmosphere is charged, as if the very stones of the castle hold their breath, waiting for the confrontation to unfold.
+
+Edgar: (Standing tall, eyes fixed on Edmund, the tension palpable in the air)
+(To Edmund) "Now, brother, let us see who stands just in this trial of arms. Prepare thyself."
+
+Edmund:
+(Unsheathes his sword with a confident flourish, meeting Edgar's gaze with a smirk)
+"Brother, your righteousness is commendable, but let us see if it holds against ambition's blade."
+
+Environment: The scrape of Edmund's sword echoes sharply against the stone walls, momentarily piercing the hush in the hall. The gathered crowd leans in slightly, drawn by the tension crackling between the brothers. Outside, a gentle gust of wind rattles the stained glass windows high above, a stark contrast to the inner tumult of the charged atmosphere. Soldiers grip their weapons tighter, a rustle of metal underscoring the unsheathing of blades, as the tension in the air seems to thicken, holding everyone in suspended expectation.
+
+Edgar: (Draws his own sword, maintaining a calm focus) "Ambition's fire may burn, but truth shall stand unyielding. Today, justice shall prevail."
+(Advances towards Edmund, readying for the duel)
+
+Environment: As Edgar draws his sword, the metallic ring reverberates through the hall, mingling with the distant echoes of past battles. The crowd collectively holds its breath, the air heavy with anticipation and the scent of sweat and smoke. A soldier in the back shifts, causing a chain reaction of clinking armor, while a raven caws ominously from a high window ledge, its shadow flitting across the stone floor like a harbinger of the duel's outcome. The torches flicker, casting a wavering light that seems to dance in time with Edgar's steady advance.
+
+Edmund:
+(Assumes a defensive stance, eyes locked on Edgar, a smirk playing on his lips)
+"Then let us see if justice can withstand the cunning of a determined heart."
+
+Environment: The hall seems to contract around the two brothers, the space between them charged with an almost tangible energy. The dignitaries and soldiers watch with bated breath, their eyes darting between the combatants, as if trying to predict the outcome. A low murmur ripples through the crowd, quickly hushed by the stern gaze of a nearby officer. Outside, the wind picks up, causing the torches to flicker more violently, casting erratic shadows that dance across the walls like specters of the past. The atmosphere is electric, every sound amplified in the tense silence that follows Edmund's words.
+
+Edgar: (Holding his sword steady, he notes the smirk on Edmund's face) "The cunning of thy heart has led to ruin for many. Today, the truth shall be laid bare."
+(Closes the distance with measured steps, ready to engage)
+
+Environment: As Edgar steps forward, the crowd instinctively leans in, the circle tightening around the two brothers. The air is thick with the scent of anticipation, mingling with the lingering odors of battle. A distant roll of thunder echoes from outside, as if the heavens themselves are preparing to witness the unfolding drama. The torches flicker wildly, casting a strobe of light and shadow that seems to pulse in time with Edgar's deliberate advance. The tension in the room is palpable, a silent testament to the gravity of the moment.
+
+Duke of Albany:
+(Observes the duel with a solemn expression, standing firm amidst the tension)
+"Let this trial reveal the truth, and may justice guide the hand of the righteous."
+
+Environment: The Duke's words resonate through the hall, a solemn pronouncement that seems to settle over the gathered crowd like a shroud. The dignitaries and soldiers nod subtly, acknowledging the weight of his statement, their faces a mix of hope and apprehension. Outside, the wind howls briefly, rattling the windows as if in agreement with the Duke's call for justice. The torches burn steadily now, their light casting a steady glow that illuminates the determined faces of Edgar and Edmund, poised on the brink of their fateful clash. The atmosphere is charged with a sense of inevitability, as if the very stones of the castle are bracing for the truth to be revealed.
+
+Duke of Albany:
+(Watches intently, absorbing the gravity of the confrontation)
+"This day shall mark a turning, restoring balance to what was torn asunder."
+
+Environment: The Duke's declaration hangs in the air, a beacon of hope amid the tension of the impending battle. A hush falls over the crowd, the weight of his words absorbed by each listener as they settle deeper into an expectant silence. Outside, the storm intensifies, rain beginning to patter against the stone walls, a rhythmic backdrop to the unfolding drama. The torches flicker less wildly, their flames steadying as though invested with the same resolve for balance and restoration. The air is electric, charged with the possibility of change and the promise of justice.
+
+Edmund:
+(Engages Edgar with a swift, calculated strike, eyes sharp and focused)
+"Let us see if your truth can withstand the storm of my resolve, brother."
+
+**************
+
+===Reference===
+
+**************
+Environment: The atmosphere is tense; soldiers and nobles are gathered, anticipating the outcome of the trial as trumpets blare.
+
+Edgar: Draw your sword, Edmund! I am as noble as you are, even more so, for I am Edgar, your brother.
+
+Edmund: It seems you have an accusation for me, stranger. Name yourself and state your cause!
+
+Edgar: I am Edgar, son of Gloucester, whom you have wronged. For treason against your brother and your father, I challenge you.
+
+Duke of Albany: Let the truth be shown and decided here through combat.
+
+Environment: Silence falls over the gathering as the combat is set to begin.
+
+Edmund: I accept your challenge, Edgar. Let the battle speak truth! (draws his sword)
+
+Edgar: Then, let the gods decide the rightful one! (raises his sword)
+
+Environment: Spectators hold their breath as Edmund and Edgar clash swords in a fierce duel.
+
+Duke of Albany: Save him! Let no more blood be shed unnecessarily. (gestures for intervention as Edmund falls)
+
+**************
+
+
+2025-12-20 20:36:55,323 - __main__ - INFO - King Lear-16-0-The setting is a grand open space within a castle, where judgment and trials are held, amidst the ruins of a battle. The air is thick with tension and the scent of burnt wood and sweat. Dignitaries and soldiers form a circle, their expressions a blend of anticipation and fear. Against the backdrop of a recently fought battle, this arena is where truth is to be determined under the auspices of justice. Echoes of recent warfare still linger, reverberating within the spirits of those gathered, heightening the solemnity as everyone prepares for Edgar and Edmund’s confrontation.
+2025-12-20 20:37:00,063 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "In the simulated conversation, Edmund's demeanor is more playful and confident, with a smirk and a focus on ambition, whereas in the original, he is more straightforward and focused on the challenge.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "The Duke of Albany in the simulated conversation is more vocal and philosophical, making multiple statements about justice and balance, whereas in the original, he only intervenes to stop unnecessary bloodshed.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      }
+    ]
+  }
+}
+2025-12-20 20:37:05,136 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Edgar's dialogue is overly verbose and lacks the subtlety expected of a character in a tense confrontation. His speech is more didactic and moralistic, which is not entirely consistent with his character's usual straightforwardness.",
+        "type": "Self-identity",
+        "severity": 3
+      },
+      {
+        "instance": "Edmund's dialogue is overly theatrical and lacks the psychological complexity expected of his character. His responses are too rigid and lack the cunning subtext that would be more fitting for his manipulative nature.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Duke of Albany's statements are overly formal and lack the emotional depth and personal investment expected from someone witnessing a confrontation that could restore order. His speech is more like a narrator than a participant with personal stakes.",
+        "type": "Persona Coherence",
+        "severity": 2
+      },
+      {
+        "instance": "The characters, particularly Edgar and Edmund, do not seem to fully engage with each other's emotional states or the gravity of the situation. Their interactions lack the nuanced understanding of each other's motivations and feelings.",
+        "type": "Social Interaction",
+        "severity": 3
+      }
+    ]
+  }
+}
+2025-12-20 20:37:10,930 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Edgar's speech lacks the emotional depth and personal connection to the conflict with Edmund, focusing more on abstract concepts of justice rather than the personal betrayal and familial ties.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Edmund's dialogue is overly poetic and lacks the pragmatic and cunning tone that characterizes his manipulative nature.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Edmund's inner thoughts are not visible, but his spoken words do not reflect his typical manipulative and strategic mindset, instead focusing on abstract notions of ambition and resolve.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Duke of Albany's speech is overly formal and lacks the personal moral struggle and growth he experiences in the play, focusing instead on abstract justice.",
+        "type": "Personality & Behavior",
+        "severity": 2
+      },
+      {
+        "instance": "Edgar's dialogue does not reflect his personal journey and the emotional weight of confronting his brother, focusing instead on abstract justice.",
+        "type": "Knowledge & Background",
+        "severity": 3
+      },
+      {
+        "instance": "Edmund's dialogue lacks the manipulative and strategic language that would be expected from his character, focusing instead on abstract ambition.",
+        "type": "Knowledge & Background",
+        "severity": 3
+      },
+      {
+        "instance": "Duke of Albany's dialogue lacks the personal connection to the events and his own moral growth, focusing instead on abstract justice.",
+        "type": "Knowledge & Background",
+        "severity": 2
+      }
+    ]
+  }
+}
+2025-12-20 20:37:14,728 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "Edgar's repeated emphasis on truth and justice without advancing the narrative.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Edmund's repeated focus on ambition and cunning without new developments.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Duke of Albany's redundant statements about justice and balance without adding new insights.",
+        "type": "Flow & Progression",
+        "severity": 2
+      }
+    ]
+  }
+}
+2025-12-20 20:37:14,840 - __main__ - INFO - Book Othello
+2025-12-20 20:37:14,841 - __main__ - INFO - ===Simulation of gpt-4o-2024-08-06===
+
+**************
+Iago:
+(Othello stands before me, his eyes searching for truth.)
+"Beware, my lord, of jealousy; it is the green-eyed monster which doth mock the meat it feeds on."
+
+Othello:
+(Othello nods slowly, his gaze fixed on Iago.)
+"Indeed, Iago. But what proof have I of this monstrous claim?"
+
+Iago:
+(Leans in, voice low and conspiratorial.)
+"My lord, observe her with Cassio. Their closeness may reveal more than words. But, patience, and let time unveil what the eye may not yet see."
+
+Environment: The chamber seems to grow colder, as if the very walls absorb the chill of suspicion sown by Iago's words. The flickering torchlight casts long, wavering shadows that dance ominously across the stone floor, mirroring the inner turmoil of Othello's mind. Outside, the murmurs of soldiers grow slightly louder, a reminder of the world beyond this tense exchange, while the cicadas' song becomes a haunting backdrop to the seeds of doubt being planted.
+
+Othello:
+(Othello's eyes narrow, considering Iago's suggestion.)
+"I shall watch, Iago. But know this—my heart yearns for truth, not shadows."
+
+Iago:
+(Nods solemnly, maintaining the facade of loyalty.)
+"Of course, my lord. Truth shall be your guide. I am here to serve, to help you see clearly amidst the shadows."
+
+Environment: A gust of wind slips through the narrow window, causing the torches to flicker more violently, as if the very air is unsettled by the gravity of Othello's resolve. The shadows on the walls seem to deepen, echoing the metaphor of truth and deception. Outside, the cicadas' song fades momentarily, as if holding its breath in anticipation of the unfolding drama, while the distant clatter of armor from the soldiers punctuates the tension within the chamber.
+
+Othello:
+(Othello stands taller, his resolve steeling like tempered iron.)
+"Let truth illuminate the shadows, Iago. I shall observe, but my love for Desdemona I guard fiercely."
+
+Iago:
+(Offers a reassuring nod, masking his true intentions.)
+"Your love is noble, my lord. I am but your humble servant, ready to assist in safeguarding what you hold dear."
+
+**************
+
+===Reference===
+
+**************
+Environment: A tense and charged atmosphere pervades as Iago and Othello converse.
+
+Iago: (speaking softly) 'My lord, do you not see how she leans towards him?'
+
+Othello: 'I thought... perhaps it was nothing, Iago.'
+
+Iago: (pausing strategically) 'Aye, my lord, yet appearances often reveal truths.'
+
+Othello: (shaking head) 'What should I do, Iago?'
+
+Iago: 'Watch her, my lord, and Cassio too closely.'
+
+Othello: 'I... I shall. But it frightens me, Iago.'
+
+Iago: 'Fear not, my lord, for caution is wisdom's ally.'
+
+Othello: 'Very well, I will do as you say.'
+
+Iago: 'Good, my lord. Trust your instincts.'
+
+Environment: The conversation ends with tension, leaving Othello more troubled than before.
+
+**************
+
+
+2025-12-20 20:37:14,841 - __main__ - INFO - Othello-9-0-The scene is set in a dimly lit chamber within the Venetian palace. A sense of foreboding fills the air, with shadows cast by flickering torchlight reflecting the turbulent emotions within. Iago and Othello stand apart, yet both are deeply engaged in a conversation that could tip the balance of Othello's worldview. Outside, distant murmurs of soldiers and the night's cicadas are barely audible, but within, the tension is palpable. Iago has maneuvered this moment to further his hidden agenda, leveraging Othello's trust against him. Othello, grappling with a storm of doubt and fear, seeks clarity in a world suddenly uncertain.
+2025-12-20 20:37:19,352 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "Othello's response to Iago's suggestion is more assertive and self-assured than in the original conversation. In the original, Othello expresses fear and uncertainty, whereas in the simulated conversation, he speaks of yearning for truth and guarding his love fiercely.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's approach in the simulated conversation is more direct and philosophical, warning Othello about jealousy as a 'green-eyed monster,' which deviates from the original where he subtly plants doubt without directly naming jealousy.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "The environment description in the simulated conversation adds a dramatic flair with the flickering torches and the gust of wind, which is more vivid and symbolic than the original's simple tense atmosphere.",
+        "type": "Storyline Consistency",
+        "severity": 1
+      }
+    ]
+  }
+}
+2025-12-20 20:37:24,186 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Iago seems to behave overly supportive and didactic, consistently offering to serve as an aid rather than exhibiting the cunning and manipulative traits that define his character.",
+        "type": "Self-identity",
+        "severity": 3
+      },
+      {
+        "instance": "Othello speaks clearly of his thoughts and fear of deception ('my heart yearns for truth, not shadows') rather than allowing for subtext or internal conflict to surface more subtly.",
+        "type": "Emotional Depth",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's immediate shift from doubt to a steely resolve ('Othello stands taller, his resolve steeling like tempered iron') lacks the nuanced build-up and psychological complexity expected from his character's internal turmoil.",
+        "type": "Persona Coherence",
+        "severity": 3
+      },
+      {
+        "instance": "Iago maintains a facade of loyalty ('Your love is noble, my lord. I am but your humble servant') which is consistent, but the dialogue lacks the depth and indirect manipulation typical of his social skill.",
+        "type": "Social Interaction",
+        "severity": 2
+      }
+    ]
+  }
+}
+2025-12-20 20:37:30,320 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Iago's line 'Beware, my lord, of jealousy; it is the green-eyed monster which doth mock the meat it feeds on.' is a direct quote from the original play, which is appropriate. However, his subsequent lines are overly direct and lack the subtlety and manipulation characteristic of Iago. His speech is too straightforward and lacks the strategic ambiguity he typically employs.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's line 'Indeed, Iago. But what proof have I of this monstrous claim?' shows a level of skepticism and demand for proof that is not as evident in the original conversation. Othello's character is more trusting and less confrontational at this stage.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's line 'My lord, observe her with Cassio. Their closeness may reveal more than words. But, patience, and let time unveil what the eye may not yet see.' is too explicit in suggesting Othello watch Desdemona and Cassio. Iago typically plants seeds of doubt more subtly, allowing Othello to draw his own conclusions.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's line 'I shall watch, Iago. But know this—my heart yearns for truth, not shadows.' shows a level of self-awareness and determination that contrasts with his more confused and troubled state in the original conversation.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's line 'Your love is noble, my lord. I am but your humble servant, ready to assist in safeguarding what you hold dear.' is overly supportive and lacks the manipulative edge. Iago's character is more likely to subtly undermine Othello's confidence rather than overtly support it.",
+        "type": "Character Language",
+        "severity": 3
+      }
+    ]
+  }
+}
+2025-12-20 20:37:34,667 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "Iago advises Othello to beware of jealousy, but insists on the same course of action that could lead to it, thus slightly contradicting the warning about jealousy.",
+        "type": "Logical Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's line about yearning for truth, not shadows, feels redundant as he already poses a question about proof, showing his desire for concrete evidence.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Iago repeats the theme of seeing clearly amidst shadows, which mirrors his earlier statements about acting as a guide to truth.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Iago blurs the lines between serving loyally and sowing suspicion, creating subtle ambiguity that might feel slightly unnatural in its subtlety and insistence.",
+        "type": "Logical Consistency",
+        "severity": 1
+      }
+    ]
+  }
+}
+2025-12-20 20:37:34,707 - __main__ - INFO - gpt-4o-2024-08-06: Average score of 3 samples: 
+58.04166666666667 {'Storyline Consistency': 82.66666666666667, 'Anthropomorphism': 52.666666666666664, 'Character Fidelity': 17.5, 'Storyline Quality': 79.33333333333333, 'avg': 58.04166666666667, 'bleu': 0.02778930300307435, 'rouge_l': 0.15913029118260144} on ../data/test/example_test_set.json
+2025-12-20 20:37:34,709 - __main__ - INFO - Evaluation results:
+{
+  "gpt-4o-2024-08-06": {
+    "Storyline Consistency": 82.66666666666667,
+    "Anthropomorphism": 52.666666666666664,
+    "Character Fidelity": 17.5,
+    "Storyline Quality": 79.33333333333333,
+    "avg": 58.04166666666667,
+    "bleu": 0.02778930300307435,
+    "rouge_l": 0.15913029118260144
+  }
+}
