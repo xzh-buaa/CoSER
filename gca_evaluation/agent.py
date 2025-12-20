@@ -1,5 +1,8 @@
 import json
 from typing import Dict, List
+
+from langchain_core.documents import Document
+
 from utils import config, fix_repeation
 from openai import OpenAI
 import copy
@@ -7,8 +10,8 @@ import json
 
 from langchain.embeddings.base import Embeddings
 from langchain_community.vectorstores import FAISS  
-from langchain.schema import Document
-from langchain.text_splitter import RecursiveCharacterTextSplitter, CharacterTextSplitter
+# from langchain.schema import Document
+from langchain_text_splitters import RecursiveCharacterTextSplitter, CharacterTextSplitter
 
 from utils import logger, config
 

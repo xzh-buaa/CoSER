@@ -99,7 +99,7 @@ def num_tokens_from_string(string: str, encoding_name: str = "cl100k_base") -> i
 	#logger.info(f"Number of tokens: {num_tokens}")
 	return num_tokens
 
-@cached
+# @cached
 def get_response(model, messages, max_tokens=None, nth_generation=0):
 	# if messages is str
 	if isinstance(messages, str):

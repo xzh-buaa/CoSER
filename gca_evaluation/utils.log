@@ -1,0 +1,228 @@
+2025-12-19 18:24:12,889 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:24:12,889 - utils - ERROR - Error in get_response: Connection error. from model gpt-4o
+2025-12-19 18:24:12,889 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:24:16,724 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:17,592 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:17,592 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:17,592 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:17,593 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:19,155 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:19,155 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:19,155 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:19,156 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:20,727 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:20,727 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:20,727 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:20,728 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:22,222 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:22,222 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:22,222 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:22,223 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:23,747 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:23,747 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:23,747 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:23,748 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:25,249 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:25,249 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:25,249 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:25,250 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:26,754 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:26,755 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:26,755 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:26,755 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:28,250 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:28,250 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:28,250 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:28,251 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:29,764 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:29,764 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:29,764 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:29,765 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:31,255 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:31,255 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:31,255 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:31,256 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:32,751 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:32,751 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:32,751 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:32,752 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:34,238 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:34,238 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:34,238 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:34,239 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:35,816 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:35,816 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:35,816 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:35,817 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:37,425 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:37,425 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:37,425 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:37,426 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:38,919 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:38,920 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:38,920 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:38,920 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:40,426 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:40,426 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:40,426 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:40,427 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:41,958 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:41,958 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:41,958 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:41,959 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:43,465 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:43,466 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:43,466 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:43,466 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:25:44,973 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:25:44,973 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:25:44,973 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:25:44,974 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:06,584 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:06,584 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:06,584 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:06,585 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:08,134 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:08,134 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:08,134 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:08,135 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:10,680 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:10,680 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:10,680 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:10,681 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:12,206 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:12,206 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:12,207 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:12,207 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:13,691 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:13,691 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:13,691 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:13,692 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:15,223 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:15,223 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:15,223 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:15,224 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:16,763 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:16,763 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:16,763 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:16,764 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:18,284 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:18,284 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:18,284 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:18,285 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:19,778 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:19,778 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:19,778 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:19,779 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:41,436 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:41,436 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:41,436 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:41,437 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:42,907 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:42,907 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:42,907 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:42,909 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:44,401 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:44,401 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:44,401 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:44,402 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:45,900 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:45,900 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:45,900 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:45,901 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:47,394 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:47,394 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:47,394 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:47,395 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:26:48,926 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:26:48,926 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o
+2025-12-19 18:26:48,926 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:26:48,927 - utils - ERROR - Number of input tokens: 952
+2025-12-19 18:28:42,378 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:28:42,379 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o-2024-08-06
+2025-12-19 18:28:42,379 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:28:42,552 - utils - ERROR - Number of input tokens: 1892
+2025-12-19 18:28:44,017 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:28:44,017 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o-2024-08-06
+2025-12-19 18:28:44,017 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:28:44,018 - utils - ERROR - Number of input tokens: 1892
+2025-12-19 18:28:45,487 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2025-12-19 18:28:45,487 - utils - ERROR - Error in get_response: 'str' object has no attribute 'choices' from model gpt-4o-2024-08-06
+2025-12-19 18:28:45,487 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-19 18:28:45,488 - utils - ERROR - Number of input tokens: 1892

@@ -22,7 +22,7 @@ parser = argparse.ArgumentParser(
 parser.add_argument(
     '--test_file',
     type=str,
-    default='data/test/test_set.json',
+    default='../data/test/example_test_set.json',
     help='Path to the test dataset'
 )
 parser.add_argument(
@@ -36,26 +36,26 @@ parser.add_argument(
 parser.add_argument(
     '--actor_model',
     type=str,
-    default='gpt-4o',
+    default='llama-3.1-8b',
     help='Name of the model to use for role-playing'
 )
 parser.add_argument(
     '--judge_model',
     type=str,
-    default='gpt-4o',
+    default='gpt-4o-2024-08-06',
     help='Name of the model to use for LLM judging'
 )
 parser.add_argument(
     '--env_model',
     type=str,
-    default='gpt-4o',
+    default='gpt-4o-2024-08-06',
     help='Name of the model to use for environment response'
 )
 parser.add_argument(
     '--nsp_model',
     type=str,
-    default='gpt-4o-mini',
-    help='Name of the model to use for next-speaker prediction, default to gpt-4o-mini, but recommend Coser-70B or self-deployed models for better cost-efficiency.'
+    default='gpt-4o-2024-08-06',
+    help='Name of the model to use for next-speaker prediction, default to gpt-4o-2024-08-06, but recommend Coser-70B or self-deployed models for better cost-efficiency.'
 )
 
 # Runtime settings
@@ -139,7 +139,7 @@ def gca_simulation(test_file, actor_model, env_model, nsp_model, retrieval, nth_
     set_cache_path(cache_path)
     
     # Load test set
-    test_dataset = json.load(open(test_file, 'r'))
+    test_dataset = json.load(open(test_file, 'r', encoding='utf-8'))
     results = []
 
     # Configure output path based on model and retrieval settings
@@ -150,7 +150,7 @@ def gca_simulation(test_file, actor_model, env_model, nsp_model, retrieval, nth_
 
     # Return cached results if available 
     if os.path.exists(simulation_path) and not args.regenerate:
-        return json.load(open(simulation_path, 'r'))
+        return json.load(open(simulation_path, 'r', encoding='utf-8'))
 
     # Traverse each test sample in the test dataset
     for circumstance in test_dataset:
@@ -166,7 +166,7 @@ def gca_simulation(test_file, actor_model, env_model, nsp_model, retrieval, nth_
 
         # Load additional book data if retrieval is enabled
         if retrieval:
-            book_database = json.load(open(f'{args.book_data}/{book_title}.json', 'r'))
+            book_database = json.load(open(f'{args.book_data}/{book_title}.json', 'r', encoding='utf-8'))
 
         # Identify the character lists
         plot_characters = [ c['name'] for c in plot['key_characters']] 
@@ -328,7 +328,7 @@ def gca_simulation(test_file, actor_model, env_model, nsp_model, retrieval, nth_
 
     # Save simulation results
     os.makedirs(os.path.dirname(simulation_path), exist_ok=True)
-    with open(simulation_path, 'w') as f:
+    with open(simulation_path, 'w', encoding='utf-8') as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
 
     return results
@@ -372,11 +372,11 @@ def gca_judging(test_file, actor_model, retrieval, judge_model, nth_exp=0):
     
     # Return cached evaluation results if available
     if os.path.exists(evaluation_path) and not (args.regenerate or args.reevaluate):
-        res = json.load(open(evaluation_path, 'r'))
+        res = json.load(open(evaluation_path, 'r', encoding='utf-8'))
         return res['scores'], res['cases']
     
     # Load the simulation results
-    simulation_results = json.load(open(simulation_path, 'r'))
+    simulation_results = json.load(open(simulation_path, 'r', encoding='utf-8'))
 
     # Define evaluation dimensions
     dimensions = ['Storyline Consistency', 'Anthropomorphism', 'Character Fidelity', 'Storyline Quality']
@@ -487,7 +487,7 @@ def gca_judging(test_file, actor_model, retrieval, judge_model, nth_exp=0):
 
     # Save evaluation results
     os.makedirs(os.path.dirname(evaluation_path), exist_ok=True)
-    with open(evaluation_path, 'w') as f:
+    with open(evaluation_path, 'w', encoding='utf-8') as f:
         json.dump({'scores': avg_scores, 'cases': cases}, f, ensure_ascii=False, indent=2)
 
     return avg_scores, cases

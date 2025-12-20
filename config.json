@@ -1,0 +1,7 @@
+{
+    "api_key": "sk-91Taoj5wZC1qTfbGxfIxzP0sX2NRwrG8WhnBZPvmGrOjwg6M",
+    "base_url": "https://yunwu.zeabur.app",
+    "embedding_model": "<optional, if you want to employ RAG and use different embedding model >", 
+    "embedding_api_key": "<optional>", 
+    "embedding_base_url": "<optional>"
+}
