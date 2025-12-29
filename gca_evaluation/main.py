@@ -22,7 +22,7 @@ parser = argparse.ArgumentParser(
 parser.add_argument(
     '--test_file',
     type=str,
-    default='../data/test/example_test_set.json',
+    default='../data/test/Othello_CoSER.json',
     help='Path to the test dataset'
 )
 parser.add_argument(

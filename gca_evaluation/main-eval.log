@@ -1926,3 +1926,9 @@ Environment: The conversation ends with tension, leaving Othello more troubled t
     "rouge_l": 0.15913029118260144
   }
 }
+2025-12-21 20:49:11,996 - __main__ - INFO - Conducting GCA Simulation for llama-3.1-8b on ../data/test/example_test_set.json
+
+The results will be saved to exp/simulation/example_test_set_llama-3.1-8b.json
+2025-12-21 20:49:11,996 - __main__ - INFO - ==========Book King Lear==========
+2025-12-21 20:49:11,997 - __main__ - INFO - ===Round 0===
+
