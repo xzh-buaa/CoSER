@@ -274,3 +274,7 @@
 2025-12-20 20:24:11,992 - utils - ERROR - Error in get_response: Error code: 403 - {'error': {'message': 'This token has no access to model: llama-3.1-8b (request id: 20251220202411734518748OS0uSsl9)', 'message_zh': '该令牌无权访问模型: llama-3.1-8b', 'type': 'new_api_error'}} from model llama-3.1-8b
 2025-12-20 20:24:11,992 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
 2025-12-20 20:24:11,993 - utils - ERROR - Number of input tokens: 1907
+2025-12-30 21:35:51,140 - utils - ERROR - Prompt: Othello:  (his voice rises to a shout, his eyes blazing with fury) You're a hypocrite, Desdemona, a deceiver. I'll show you the truth, the truth that will bring you to your knees. (pulls out the handkerchief, holding it up like a trophy) This is the proof of your infidelity. This is the end of our marriage.
+2025-12-30 21:35:51,151 - utils - ERROR - Error in get_response: Request timed out. from model llama-3.1-8b
+2025-12-30 21:35:51,151 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2025-12-30 21:35:53,973 - utils - ERROR - Number of input tokens: 1762
