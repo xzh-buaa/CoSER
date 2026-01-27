@@ -278,3 +278,21 @@
 2025-12-30 21:35:51,151 - utils - ERROR - Error in get_response: Request timed out. from model llama-3.1-8b
 2025-12-30 21:35:51,151 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
 2025-12-30 21:35:53,973 - utils - ERROR - Number of input tokens: 1762
+2026-01-05 00:06:29,019 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2026-01-05 00:06:29,020 - utils - ERROR - Error in get_response: Error code: 429 - {'error': {'message': '当前分组上游负载已饱和，请稍后再试', 'type': 'upstream_error', 'param': '', 'code': '429'}} from model gemini-2.5-pro
+2026-01-05 00:06:29,020 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2026-01-05 00:06:29,235 - utils - ERROR - Number of input tokens: 1746
+2026-01-05 00:06:33,838 - utils - ERROR - Prompt: ===Conversation Start===
+
+
+2026-01-05 00:06:33,838 - utils - ERROR - Error in get_response: Error code: 429 - {'error': {'message': '当前分组上游负载已饱和，请稍后再试', 'type': 'upstream_error', 'param': '', 'code': '429'}} from model gemini-2.5-pro
+2026-01-05 00:06:33,838 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2026-01-05 00:06:33,840 - utils - ERROR - Number of input tokens: 1746
+2026-01-05 01:57:03,768 - utils - ERROR - Prompt: Othello:
+(My voice is a harsh, grating sound, devoid of the love it once held for her.)
+By heaven, I saw my handkerchief in his hand! Sweet soul, take heed of perjury; thou art on thy deathbed. Confess freely of thy sin.
+2026-01-05 01:57:03,769 - utils - ERROR - Error in get_response: Error code: 429 - {'error': {'message': 'received empty response from Gemini: no meaningful content in candidates (request id: 20260105015658122925229IpF2AXGs)', 'type': 'channel_error', 'param': '', 'code': 'channel:empty_response'}} from model gemini-2.5-pro
+2026-01-05 01:57:03,769 - utils - ERROR - Could not print response: cannot access local variable 'response' where it is not associated with a value
+2026-01-05 01:57:03,942 - utils - ERROR - Number of input tokens: 1746

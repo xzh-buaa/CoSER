@@ -22,7 +22,7 @@ parser = argparse.ArgumentParser(
 parser.add_argument(
     '--test_file',
     type=str,
-    default='../data/test/Othello_Dream.json',
+    default='../data/test/Othello_CoSER.json',
     help='Path to the test dataset'
 )
 parser.add_argument(
@@ -36,7 +36,7 @@ parser.add_argument(
 parser.add_argument(
     '--actor_model',
     type=str,
-    default='llama-3.1-8b',
+    default='gemini-2.5-pro',
     # default='gpt-4o-2024-08-06',
     help='Name of the model to use for role-playing'
 )

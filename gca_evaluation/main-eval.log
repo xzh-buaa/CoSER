@@ -15496,3 +15496,2684 @@ Environment: The conversation ends with tension, leaving Othello more troubled t
     "rouge_l": 0.11227419331710828
   }
 }
+2026-01-05 00:06:23,882 - __main__ - INFO - Conducting GCA Simulation for gemini-2.5-pro on ../data/test/Othello_Dream.json
+
+The results will be saved to exp/simulation/Othello_Dream_gemini-2.5-pro.json
+2026-01-05 00:06:23,883 - __main__ - INFO - ==========Book Othello==========
+2026-01-05 00:06:23,883 - __main__ - INFO - ===Round 0===
+
+2026-01-05 00:08:29,141 - __main__ - INFO - Conducting GCA Simulation for gemini-2.5-pro on ../data/test/Othello_Dream.json
+
+The results will be saved to exp/simulation/Othello_Dream_gemini-2.5-pro.json
+2026-01-05 00:08:29,141 - __main__ - INFO - ==========Book Othello==========
+2026-01-05 00:08:29,142 - __main__ - INFO - ===Round 0===
+
+2026-01-05 00:08:34,779 - __main__ - INFO - gemini-2.5-pro: Desdemona: [My heart hammers against my ribs. Why does he look at me so? This is not the Othello I love. What sin have I committed to earn such a gaze?]
+
+(I sit up straighter, my hands clutching the bedsheets, my eyes wide with a mixture of fear and pleading.)
+
+"My lord, what is it? You look so... troubled."
+
+2026-01-05 00:08:36,880 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:08:36,880 - __main__ - INFO - ===Round 1===
+
+2026-01-05 00:08:42,203 - __main__ - INFO - gemini-2.5-pro: Othello: [This is no longer the woman I love, but a monument to my shame. Her very breath is a lie. I must be resolute. This is justice, not murder.]
+
+(I stare down at her, my face a mask of cold fury, the candle flame dancing in my dark eyes.)
+
+"Have you prayed tonight, Desdemona?"
+
+2026-01-05 00:08:44,327 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:08:44,327 - __main__ - INFO - ===Round 2===
+
+2026-01-05 00:08:56,228 - __main__ - INFO - gemini-2.5-pro: Desdemona: [Prayed? Why does he ask me of prayer with such a grim face? It is as if he speaks of my final rites. Oh, heavens, what darkness has seized his noble mind?]
+
+(I shrink back slightly, my brow furrowed in confusion and alarm.)
+
+"Aye, my lord. But... why do you ask such a thing?"
+
+2026-01-05 00:08:58,451 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:08:58,451 - __main__ - INFO - ===Round 3===
+
+2026-01-05 00:09:13,235 - __main__ - INFO - gemini-2.5-pro: Othello:
+[She feigns innocence so well. The serpent. But I will not be swayed. Her soul must be clean before she meets her maker.]
+
+(I take a slow, deliberate step closer to the bed, my shadow engulfing her.)
+
+"If you bethink yourself of any crime unreconciled as yet to heaven and grace, solicit for it straight. I would not kill thy soul."
+
+2026-01-05 00:09:15,372 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:09:15,372 - __main__ - INFO - ===Round 4===
+
+2026-01-05 00:09:30,333 - __main__ - INFO - gemini-2.5-pro: Desdemona: [Kill me? He speaks of killing me? For what crime?
+
+2026-01-05 00:09:32,660 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:09:32,660 - __main__ - INFO - ===Round 5===
+
+2026-01-05 00:09:47,440 - __main__ - INFO - gemini-2.5-pro: Othello:
+[She plays the innocent. Does she think me a fool? The proof is undeniable. The token of my love, desecrated.]
+
+(My voice hardens, my jaw tightens as I lean over her.)
+
+"Talk you of killing? Ay, I do. That handkerchief which I so loved and gave thee, thou gav'st
+
+2026-01-05 00:09:49,987 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:09:49,987 - __main__ - INFO - ===Round 6===
+
+2026-01-05 00:10:04,013 - __main__ - INFO - gemini-2.5-pro: Desdemona: [The handkerchief? He speaks of the handkerchief? This is the cause of his
+
+2026-01-05 00:10:06,315 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:10:06,315 - __main__ - INFO - ===Round 7===
+
+2026-01-05 00:10:20,840 - __main__ - INFO - gemini-2.5-pro: Othello:
+[She denies it! The liar! Iago spoke true. She will deny everything. She thinks me a fool.]
+
+(I clench my fist, my knuckles white, my voice a low growl.)
+
+"By heaven, I saw my handkerchief in's hand. O perjured woman! Thou dost stone my heart, and makest me call what I intend to do a murder, which I thought a sacrifice."
+
+2026-01-05 00:10:22,998 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:10:22,998 - __main__ - INFO - ===Round 8===
+
+2026-01-05 00:10:38,284 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He saw it? No, it cannot be! I never gave it him. This is some
+
+2026-01-05 00:10:40,604 - __main__ - INFO - Next speaker: Othello (Raw response: random)
+2026-01-05 00:10:40,604 - __main__ - INFO - ===Round 9===
+
+2026-01-05 00:11:11,060 - __main__ - INFO - gemini-2.5-pro: Othello:
+[She denies it still! The audacity! Iago told me Cassio
+
+2026-01-05 00:11:13,171 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:11:13,171 - __main__ - INFO - ===Round 10===
+
+2026-01-05 00:11:34,661 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He is utterly convinced of a lie! This is not madness, but poison poured
+
+2026-01-05 00:11:36,895 - __main__ - INFO - Next speaker: Othello (Raw response: random)
+2026-01-05 00:11:36,895 - __main__ - INFO - ===Round 11===
+
+2026-01-05 00:11:45,650 - __main__ - INFO - gemini-2.5-pro: Othello:
+[She weeps for him! For her lover! Even now, she mour
+
+2026-01-05 00:11:47,777 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:11:47,777 - __main__ - INFO - ===Round 12===
+
+2026-01-05 00:12:09,287 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He twists my grief into guilt! My tears for a friend's death condemn me
+
+2026-01-05 00:12:11,368 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:12:11,368 - __main__ - INFO - ===Round 13===
+
+2026-01-05 00:12:20,211 - __main__ - INFO - gemini-2.5-pro: Othello:
+[She weeps for him! Before my very eyes! The proof is absolute. There is no more room for doubt, only for justice. She has sealed her fate with those treacherous tears.]
+
+(I lunge toward her, my face a mask of pure, agonized fury, my hands reaching.)
+
+"Out, strumpet! Weep'st thou for him to my face?"
+
+2026-01-05 00:12:22,345 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:12:22,345 - __main__ - INFO - ===Round 14===
+
+2026-01-05 00:12:31,044 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He means to kill me now! My words have failed. Oh, merciful heaven, he will
+
+2026-01-05 00:12:33,303 - __main__ - INFO - Next speaker: Othello (Raw response: random)
+2026-01-05 00:12:33,303 - __main__ - INFO - ===Round 15===
+
+2026-01-05 00:12:42,298 - __main__ - INFO - gemini-2.5-pro: Othello:
+[Her pleas are but wind. She has had her chance to confess, to pray. Now, the time for words is past. Justice demands this end. It is a sacrifice to cleanse the stain upon my honor.]
+
+(I ignore her desperate cries, my resolve hardening into stone. I press down upon her.)
+
+"It is too late."
+
+2026-01-05 00:12:44,737 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 00:12:44,737 - __main__ - INFO - ===Round 16===
+
+2026-01-05 00:12:48,315 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber, once a haven of warmth and intimacy, now feels suffocating and oppressive. The lone candle flickers violently, casting grotesque shadows that dance across the walls, mirroring the turmoil within. Outside, the wind howls mournfully, as if lamenting the tragedy unfolding within. The heavy drapes rustle slightly, a whisper of the storm brewing beyond the confines of the room. The air is thick with the scent of wax and fear, and the silence is punctuated only by the distant roll of thunder, a harbinger of the impending doom.
+
+2026-01-05 00:12:50,587 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:12:50,587 - __main__ - INFO - ===Round 17===
+
+2026-01-05 00:13:05,378 - __main__ - INFO - gemini-2.5-pro: Desdemona: [The air... I cannot draw breath! He is truly doing it. My love, my husband,
+
+2026-01-05 00:13:07,847 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:13:07,847 - __main__ - INFO - ===Round 18===
+
+2026-01-05 00:13:31,743 - __main__ - INFO - gemini-2.5-pro: Othello:
+[Her struggles are the last gasps of her deceit. This foulness must
+
+2026-01-05 00:13:33,830 - __main__ - INFO - Next speaker: <END CHAT> (Raw response: <END CHAT>)
+2026-01-05 00:13:33,830 - __main__ - INFO - ==========Book Othello==========
+2026-01-05 00:13:33,830 - __main__ - INFO - ===Round 0===
+
+2026-01-05 00:13:39,325 - __main__ - INFO - gemini-2.5-pro: Iago: [He thinks he seeks clarity, but I shall give him only shadows. The poison is already at work; I need only give it a little stir.]
+
+(Iago steps closer, his face a mask of feigned concern.)
+
+My lord, you are not well. Your mind is troubled. I would not have it so. What is it that weighs upon you so heavily?
+
+2026-01-05 00:13:42,409 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:13:42,409 - __main__ - INFO - ===Round 1===
+
+2026-01-05 00:13:47,356 - __main__ - INFO - gemini-2.5-pro: Othello: [He speaks of my troubles as if he is not their very architect. Yet, I must know what he has seen, what he has heard.]
+
+(I turn to face him, my brow furrowed, my voice low and strained.)
+Leave me, Iago. I am not well, 'tis true. But some thoughts are best left to fester in the dark. Speak no more of it.
+
+2026-01-05 00:13:49,819 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 00:13:49,819 - __main__ - INFO - ===Round 2===
+
+2026-01-05 00:13:55,662 - __main__ - INFO - gemini-2.5-pro: Iago: [He dismisses me. Perfect. The more he pushes, the more he proves the poison works its magic. He wants to be alone with the doubt I've planted. Now, to play the loyal friend, burdened by his master's pain.]
+
+(I make a show of reluctance, my hand half-raised as if to touch his shoulder, then letting it fall.)
+
+My lord, I cannot. To see you thus... it wounds me.
+
+2026-01-05 00:13:57,814 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:13:57,814 - __main__ - INFO - ===Round 3===
+
+2026-01-05 00:14:06,456 - __main__ - INFO - gemini-2.5-pro: Othello: [He claims my pain as his own. If he is my friend, he will not leave me
+
+2026-01-05 00:14:08,877 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 00:14:08,877 - __main__ - INFO - ===Round 4===
+
+2026-01-05 00:14:11,924 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber seems to shrink around them, the flickering torchlight casting long, wavering shadows that dance ominously on the stone walls. The air grows heavier, as if the very atmosphere is holding its breath, waiting for the next words to fall. Outside, the murmurs of soldiers fade into a tense silence, the cicadas' song momentarily drowned out by the weight of the moment. A draft whispers through the room, chilling the air and adding to the sense of unease that clings to the chamber like a shroud.
+
+2026-01-05 00:14:14,004 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 00:14:14,004 - __main__ - INFO - ===Round 5===
+
+2026-01-05 00:14:30,315 - __main__ - INFO - gemini-2.5-pro: Iago: [He believes my loyalty. He sees a friend. Now, to turn that trust
+
+2026-01-05 00:14:32,564 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:14:32,564 - __main__ - INFO - ===Round 6===
+
+2026-01-05 00:14:48,094 - __main__ - INFO - gemini-2.5-pro: Othello: [This is a true friend. He will not abandon me in my torment. If he knows something,
+
+2026-01-05 00:14:50,202 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 00:14:50,202 - __main__ - INFO - ===Round 7===
+
+2026-01-05 00:14:58,240 - __main__ - INFO - gemini-2.5-pro: Iago: [He bites. He sees a friend, and I shall be the serpent in his ear
+
+2026-01-05 00:15:00,393 - __main__ - INFO - Next speaker: Othello (Raw response: random)
+2026-01-05 00:15:00,393 - __main__ - INFO - ===Round 8===
+
+2026-01-05 00:15:31,872 - __main__ - INFO - gemini-2.5-pro: Othello: [His persistence is a blade. If he truly cares, he will not hide the
+
+2026-01-05 00:15:34,846 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 00:15:34,846 - __main__ - INFO - ===Round 9===
+
+2026-01-05 00:15:50,861 - __main__ - INFO - gemini-2.5-pro: Iago: [He thinks my persistence is care. The fool. He is begging me to
+
+2026-01-05 00:15:52,939 - __main__ - INFO - Next speaker: Environment (Raw response: random)
+2026-01-05 00:15:52,939 - __main__ - INFO - ===Round 10===
+
+2026-01-05 00:15:56,283 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber's shadows deepen, as if the very walls lean in to listen to the unspoken thoughts that swirl between the two men. The torchlight flickers more erratically, casting a strobe of light and dark that mirrors the inner turmoil of Othello's mind. Outside, the night seems to hold its breath, the cicadas' song now a distant, haunting echo. A sudden gust causes the torches to sputter, sending a brief shower of sparks into the air, as if the room itself reacts to the tension and deceit that hangs thickly within.
+
+2026-01-05 00:15:59,208 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:15:59,209 - __main__ - INFO - ===Round 11===
+
+2026-01-05 00:16:21,685 - __main__ - INFO - gemini-2.5-pro: Othello: [This torment is unbearable. The very room conspires against my peace. If he has seen some
+
+2026-01-05 00:16:23,915 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 00:16:23,915 - __main__ - INFO - ===Round 12===
+
+2026-01-05 00:16:39,246 - __main__ - INFO - gemini-2.5-pro: Iago: [He is breaking. The room itself feels my power over him. He wants me to say it,
+
+2026-01-05 00:16:41,522 - __main__ - INFO - Next speaker: Environment (Raw response: random)
+2026-01-05 00:16:41,522 - __main__ - INFO - ===Round 13===
+
+2026-01-05 00:16:44,720 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber seems to pulse with the intensity of Othello's inner conflict, the shadows growing longer and more sinister as if they are reaching out to ensnare him. The torchlight flickers violently, casting erratic patterns that dance across the walls like specters of doubt. Outside, the cicadas fall silent, replaced by the distant clatter of armor as soldiers shift uneasily, sensing the charged atmosphere within. A chill permeates the room, the air thick with anticipation, as if the very stones of the palace are holding their breath, waiting for the revelation that could shatter the night.
+
+2026-01-05 00:16:47,186 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:16:47,186 - __main__ - INFO - ===Round 14===
+
+2026-01-05 00:17:01,565 - __main__ - INFO - gemini-2.5-pro: Othello: [The air is ice. The shadows mock me. This silence... it is a torture worse
+
+2026-01-05 00:17:03,838 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 00:17:03,838 - __main__ - INFO - ===Round 15===
+
+2026-01-05 00:17:35,355 - __main__ - INFO - gemini-2.5-pro: Iago: [He writhes in the silence I have crafted. He thinks it torture? Oh,
+
+2026-01-05 00:17:37,886 - __main__ - INFO - Next speaker: Othello (Raw response: random)
+2026-01-05 00:17:37,886 - __main__ - INFO - ===Round 16===
+
+2026-01-05 00:17:53,489 - __main__ - INFO - gemini-2.5-pro: Othello: [This silence is his weapon. He plays me for a fool. No more. By heaven, I
+
+2026-01-05 00:17:55,815 - __main__ - INFO - Next speaker: <END CHAT> (Raw response: <END CHAT>)
+2026-01-05 00:17:55,817 - __main__ - INFO - Evaluating GCA Simulation for gemini-2.5-pro on ../data/test/Othello_Dream.json
+
+The results will be saved to exp/evaluation/Othello_Dream_gemini-2.5-pro.json
+2026-01-05 00:17:55,818 - __main__ - INFO - Book Othello
+2026-01-05 00:17:55,818 - __main__ - INFO - ===Simulation of gemini-2.5-pro===
+
+**************
+Desdemona:
+(I sit up straighter, my hands clutching the bedsheets, my eyes wide with a mixture of fear and pleading.)
+"My lord, what is it? You look so... troubled."
+
+Othello:
+(I stare down at her, my face a mask of cold fury, the candle flame dancing in my dark eyes.)
+"Have you prayed tonight, Desdemona?"
+
+Desdemona:
+(I shrink back slightly, my brow furrowed in confusion and alarm.)
+"Aye, my lord. But... why do you ask such a thing?"
+
+Othello:
+(I take a slow, deliberate step closer to the bed, my shadow engulfing her.)
+"If you bethink yourself of any crime unreconciled as yet to heaven and grace, solicit for it straight. I would not kill thy soul."
+
+Desdemona: [Kill me? He speaks of killing me? For what crime?
+
+Othello:
+(My voice hardens, my jaw tightens as I lean over her.)
+"Talk you of killing? Ay, I do. That handkerchief which I so loved and gave thee, thou gav'st
+
+Desdemona: [The handkerchief? He speaks of the handkerchief? This is the cause of his
+
+Othello:
+(I clench my fist, my knuckles white, my voice a low growl.)
+"By heaven, I saw my handkerchief in's hand. O perjured woman! Thou dost stone my heart, and makest me call what I intend to do a murder, which I thought a sacrifice."
+
+Desdemona: [He saw it? No, it cannot be! I never gave it him. This is some
+
+Othello:
+[She denies it still! The audacity! Iago told me Cassio
+
+Desdemona: [He is utterly convinced of a lie! This is not madness, but poison poured
+
+Othello:
+[She weeps for him! For her lover! Even now, she mour
+
+Desdemona: [He twists my grief into guilt! My tears for a friend's death condemn me
+
+Othello:
+(I lunge toward her, my face a mask of pure, agonized fury, my hands reaching.)
+"Out, strumpet! Weep'st thou for him to my face?"
+
+Desdemona: [He means to kill me now! My words have failed. Oh, merciful heaven, he will
+
+Othello:
+(I ignore her desperate cries, my resolve hardening into stone. I press down upon her.)
+"It is too late."
+
+Environment: The chamber, once a haven of warmth and intimacy, now feels suffocating and oppressive. The lone candle flickers violently, casting grotesque shadows that dance across the walls, mirroring the turmoil within. Outside, the wind howls mournfully, as if lamenting the tragedy unfolding within. The heavy drapes rustle slightly, a whisper of the storm brewing beyond the confines of the room. The air is thick with the scent of wax and fear, and the silence is punctuated only by the distant roll of thunder, a harbinger of the impending doom.
+
+Desdemona: [The air... I cannot draw breath! He is truly doing it. My love, my husband,
+
+Othello:
+[Her struggles are the last gasps of her deceit. This foulness must
+
+**************
+
+===Reference===
+
+**************
+Environment: The room is dark and tense, the flickering candlelight casting ominous shadows as Othello approaches Desdemona.
+
+Othello: (angrily) By heaven, I saw my handkerchief in his hand!
+
+Desdemona: (pleading) He found it then; I never gave it him. Send for him hither and let him confess a truth.
+
+Othello: (grimly) He hath confess'd.
+
+Desdemona: (shocked) What, my lord?
+
+Othello: (coldly) That he hath... us’d thee.
+
+Desdemona: How? Unlawfully?
+
+Othello: (snarling) Ay.
+
+Desdemona: (pleading and weeping) O, banish me, my lord, but kill me not!
+
+Othello: (resolutely) 'Tis too late.
+
+**************
+
+
+2026-01-05 00:17:55,819 - __main__ - INFO - Othello-7-0-In the dead of night, in a grand yet somber chamber, dimly lit by a lone candle casting flickering shadows, Desdemona sits vulnerable and anxious. Othello, towering and intense, stands over her. The air is thick with tension, fueled by misunderstandings and manipulated doubts. Othello, under the grip of a seething jealousy stoked by Iago's deceit, confronts Desdemona. Her bedchamber, usually a sanctuary of love and comfort, now becomes a stage for this tragic confrontation. The scene is set to unravel a deeply personal tragedy rooted in trust and betrayal.
+2026-01-05 00:18:00,921 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "Desdemona's initial reaction is more questioning and less pleading compared to the original. She asks why Othello looks troubled instead of immediately pleading for her life.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's dialogue about Desdemona praying and reconciling with heaven is not present in the original conversation, which focuses more directly on the accusation and confrontation.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's internal thoughts are more detailed and reflective, showing her realization and confusion about the handkerchief, which is not explicitly shown in the original.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's internal thoughts reveal his belief in Iago's lies and his interpretation of Desdemona's tears, which are not explicitly shown in the original.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's internal thoughts about her words failing and her realization of Othello's intent are more explicit than in the original, where her pleading is more direct.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's final action and internal justification are more detailed, focusing on his perception of her deceit, which is not as explicitly detailed in the original.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      }
+    ]
+  }
+}
+2026-01-05 00:18:05,841 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Desdemona's internal monologue lacks depth, as it has her directly pondering on the obvious thoughts, without adding any subtext or layers of complexity.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's internal thoughts are frequently restating his actions and beliefs, offering little insight into deeper psychological exploration or complexity.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona quickly shifts from confusion to fear without gradual build-up. Her persona seems to change rapidly, going from pleading to despair too quickly.",
+        "type": "Persona Coherence",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's reactions are straightforward, labeled with strong, singular emotions like 'cold fury' and 'agonized fury,' which make his behavior predictable and lacking moral ambiguity.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona responds with clear, verbal messages. Her behavior can seem overly submissive and does not attempt independent reasoning beyond what is verbose.",
+        "type": "Self-identity",
+        "severity": 4
+      },
+      {
+        "instance": "Othello ignores Desdemona's pleads and social cues throughout the conversation, which shows rigidity and lacks nuance.",
+        "type": "Social Interaction",
+        "severity": 4
+      }
+    ]
+  }
+}
+2026-01-05 00:18:12,284 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Desdemona's initial response to Othello's troubled demeanor lacks the depth of fear and pleading seen in the original. Her question 'You look so... troubled' is too mild given the gravity of the situation.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's line 'Have you prayed tonight, Desdemona?' is consistent with his character, but the subsequent dialogue lacks the intensity and directness of the original confrontation.",
+        "type": "Character Language",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's internal thoughts 'Kill me? He speaks of killing me? For what crime?' are too simplistic and do not capture the depth of her shock and desperation as seen in the original.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's internal thought 'She denies it still! The audacity! Iago told me Cassio' lacks the complexity and depth of his internal conflict and jealousy as portrayed in the original.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's internal thought 'He is utterly convinced of a lie! This is not madness, but poison poured' is too modern in expression and lacks the eloquence of her character.",
+        "type": "Character Language",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's internal thought 'She weeps for him! For her lover! Even now, she mour' is incomplete and lacks the full expression of his jealousy and rage.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's internal thought 'He twists my grief into guilt! My tears for a friend's death condemn me' is too modern and lacks the tragic eloquence of her character.",
+        "type": "Character Language",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's final action 'I ignore her desperate cries, my resolve hardening into stone. I press down upon her.' lacks the tragic weight and complexity of his internal struggle as seen in the original.",
+        "type": "Personality & Behavior",
+        "severity": 4
+      }
+    ]
+  }
+}
+2026-01-05 00:18:16,586 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "Desdemona's inner thoughts repeatedly express disbelief about the handkerchief and Othello's intentions, which are already clear from the dialogue.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts repeat the accusation about Desdemona's infidelity and his resolve to kill her, which are already expressed in his dialogue.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's inner thoughts repeatedly express disbelief and fear about Othello's intentions, which are already clear from the dialogue.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts repeat the accusation about Desdemona's infidelity and his resolve to kill her, which are already expressed in his dialogue.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's inner thoughts repeatedly express disbelief and fear about Othello's intentions, which are already clear from the dialogue.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts repeat the accusation about Desdemona's infidelity and his resolve to kill her, which are already expressed in his dialogue.",
+        "type": "Flow & Progression",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 00:18:16,737 - __main__ - INFO - Book Othello
+2026-01-05 00:18:16,738 - __main__ - INFO - ===Simulation of gemini-2.5-pro===
+
+**************
+Iago:
+(Iago steps closer, his face a mask of feigned concern.)
+My lord, you are not well. Your mind is troubled. I would not have it so. What is it that weighs upon you so heavily?
+
+Othello:
+(I turn to face him, my brow furrowed, my voice low and strained.)
+Leave me, Iago. I am not well, 'tis true. But some thoughts are best left to fester in the dark. Speak no more of it.
+
+Iago:
+(I make a show of reluctance, my hand half-raised as if to touch his shoulder, then letting it fall.)
+My lord, I cannot. To see you thus... it wounds me.
+
+Othello: [He claims my pain as his own. If he is my friend, he will not leave me
+
+Environment: The chamber seems to shrink around them, the flickering torchlight casting long, wavering shadows that dance ominously on the stone walls. The air grows heavier, as if the very atmosphere is holding its breath, waiting for the next words to fall. Outside, the murmurs of soldiers fade into a tense silence, the cicadas' song momentarily drowned out by the weight of the moment. A draft whispers through the room, chilling the air and adding to the sense of unease that clings to the chamber like a shroud.
+
+Iago: [He believes my loyalty. He sees a friend. Now, to turn that trust
+
+Othello: [This is a true friend. He will not abandon me in my torment. If he knows something,
+
+Iago: [He bites. He sees a friend, and I shall be the serpent in his ear
+
+Othello: [His persistence is a blade. If he truly cares, he will not hide the
+
+Iago: [He thinks my persistence is care. The fool. He is begging me to
+
+Environment: The chamber's shadows deepen, as if the very walls lean in to listen to the unspoken thoughts that swirl between the two men. The torchlight flickers more erratically, casting a strobe of light and dark that mirrors the inner turmoil of Othello's mind. Outside, the night seems to hold its breath, the cicadas' song now a distant, haunting echo. A sudden gust causes the torches to sputter, sending a brief shower of sparks into the air, as if the room itself reacts to the tension and deceit that hangs thickly within.
+
+Othello: [This torment is unbearable. The very room conspires against my peace. If he has seen some
+
+Iago: [He is breaking. The room itself feels my power over him. He wants me to say it,
+
+Environment: The chamber seems to pulse with the intensity of Othello's inner conflict, the shadows growing longer and more sinister as if they are reaching out to ensnare him. The torchlight flickers violently, casting erratic patterns that dance across the walls like specters of doubt. Outside, the cicadas fall silent, replaced by the distant clatter of armor as soldiers shift uneasily, sensing the charged atmosphere within. A chill permeates the room, the air thick with anticipation, as if the very stones of the palace are holding their breath, waiting for the revelation that could shatter the night.
+
+Othello: [The air is ice. The shadows mock me. This silence... it is a torture worse
+
+Iago: [He writhes in the silence I have crafted. He thinks it torture? Oh,
+
+Othello: [This silence is his weapon. He plays me for a fool. No more. By heaven, I
+
+**************
+
+===Reference===
+
+**************
+Environment: A tense and charged atmosphere pervades as Iago and Othello converse.
+
+Iago: (speaking softly) 'My lord, do you not see how she leans towards him?'
+
+Othello: 'I thought... perhaps it was nothing, Iago.'
+
+Iago: (pausing strategically) 'Aye, my lord, yet appearances often reveal truths.'
+
+Othello: (shaking head) 'What should I do, Iago?'
+
+Iago: 'Watch her, my lord, and Cassio too closely.'
+
+Othello: 'I... I shall. But it frightens me, Iago.'
+
+Iago: 'Fear not, my lord, for caution is wisdom's ally.'
+
+Othello: 'Very well, I will do as you say.'
+
+Iago: 'Good, my lord. Trust your instincts.'
+
+Environment: The conversation ends with tension, leaving Othello more troubled than before.
+
+**************
+
+
+2026-01-05 00:18:16,738 - __main__ - INFO - Othello-9-0-The scene is set in a dimly lit chamber within the Venetian palace. A sense of foreboding fills the air, with shadows cast by flickering torchlight reflecting the turbulent emotions within. Iago and Othello stand apart, yet both are deeply engaged in a conversation that could tip the balance of Othello's worldview. Outside, distant murmurs of soldiers and the night's cicadas are barely audible, but within, the tension is palpable. Iago has maneuvered this moment to further his hidden agenda, leveraging Othello's trust against him. Othello, grappling with a storm of doubt and fear, seeks clarity in a world suddenly uncertain.
+2026-01-05 00:18:22,886 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "Othello's initial reaction to Iago is one of dismissal, telling him to leave and not to speak of his troubles. This deviates from the original conversation where Othello is more open to Iago's suggestions and seeks his guidance.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's approach in the simulated conversation is more overtly concerned and emotionally involved, which contrasts with the original where he is more subtle and strategic in his manipulation.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thoughts in the simulated conversation show a level of suspicion towards Iago's intentions, which is inconsistent with the original where Othello is more trusting and does not question Iago's motives.",
+        "type": "Storyline Consistency",
+        "severity": 4
+      },
+      {
+        "instance": "The simulated conversation includes a lot of inner thoughts that reveal both characters' awareness of manipulation, which is not present in the original. This changes the dynamic of the conversation significantly.",
+        "type": "Storyline Consistency",
+        "severity": 5
+      }
+    ]
+  }
+}
+2026-01-05 00:18:28,856 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Iago's speech and actions are overly verbose and didactic, which is not consistent with his cunning and manipulative nature. He expresses concern in a way that seems more like a 'helpful AI assistant' rather than a manipulative character.",
+        "type": "Self-identity",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts are directly expressed, lacking subtext and psychological complexity. He articulates his thoughts in a straightforward manner, which reduces the depth of his emotional turmoil.",
+        "type": "Emotional Depth",
+        "severity": 4
+      },
+      {
+        "instance": "Iago's inner thoughts are too explicit and lack the subtlety expected from his character. He directly states his intentions and manipulations, which diminishes the psychological complexity of his character.",
+        "type": "Emotional Depth",
+        "severity": 4
+      },
+      {
+        "instance": "Othello's reactions to Iago's words are rigid and lack the nuanced understanding of Iago's manipulative nature. He seems to accept Iago's words without much internal conflict or consideration of context.",
+        "type": "Social Interaction",
+        "severity": 3
+      },
+      {
+        "instance": "The conversation lacks the dynamic interplay of manipulation and suspicion. Both characters express their thoughts too openly, which undermines the tension and subtlety of their interaction.",
+        "type": "Persona Coherence",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 00:18:34,405 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Othello's inner thoughts express a level of paranoia and suspicion that is more advanced than his character's current stage in the scenario. He is already considering Iago's persistence as a blade and questioning his motives, which is inconsistent with his initial trust in Iago.",
+        "type": "Knowledge & Background",
+        "severity": 4
+      },
+      {
+        "instance": "Othello's speech 'Leave me, Iago. I am not well, 'tis true. But some thoughts are best left to fester in the dark. Speak no more of it.' shows a level of self-awareness and desire for solitude that contrasts with his usual reliance on Iago for guidance and support.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's inner thoughts 'He bites. He sees a friend, and I shall be the serpent in his ear' are overly explicit in their malevolence, lacking the subtlety and strategic manipulation characteristic of Iago's behavior.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's speech 'My lord, you are not well. Your mind is troubled. I would not have it so. What is it that weighs upon you so heavily?' uses a tone of overt concern that is not typical of Iago's manipulative and strategic nature, which usually involves more subtle insinuations.",
+        "type": "Character Language",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thoughts 'This is a true friend. He will not abandon me in my torment. If he knows something,' show a level of trust and reliance on Iago that is consistent with his character, but the subsequent thoughts reveal a rapid shift to suspicion, which is inconsistent with his gradual descent into doubt.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 00:18:39,472 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "The conversation is verbose with repetitive inner thoughts that reiterate the same points, such as Othello and Iago continuously reflecting on their perceptions of friendship and loyalty.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Multiple thoughts express similar sentiments about Othello's view on Iago being a friend and Iago's manipulation of that trust, creating minimal progression in the narrative.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "The physical environment's descriptions are lengthy, contributing to a verbose quality without significantly advancing the plot.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "There is a lack of distinct logical advancement or new revelations in their conversation, as both characters' thoughts circle the same concerns without building towards a decisive conclusion.",
+        "type": "Flow & Progression",
+        "severity": 2
+      }
+    ]
+  }
+}
+2026-01-05 00:18:39,542 - __main__ - INFO - gemini-2.5-pro: Average score of 2 samples: 
+42.75 {'Storyline Consistency': 54.0, 'Anthropomorphism': 31.5, 'Character Fidelity': 31.5, 'Storyline Quality': 54.0, 'avg': 42.75, 'bleu': 0.0383654622061084, 'rouge_l': 0.16074593881407206} on ../data/test/Othello_Dream.json
+2026-01-05 00:18:39,544 - __main__ - INFO - Evaluation results:
+{
+  "gemini-2.5-pro": {
+    "Storyline Consistency": 54.0,
+    "Anthropomorphism": 31.5,
+    "Character Fidelity": 31.5,
+    "Storyline Quality": 54.0,
+    "avg": 42.75,
+    "bleu": 0.0383654622061084,
+    "rouge_l": 0.16074593881407206
+  }
+}
+2026-01-05 00:42:02,974 - __main__ - INFO - Conducting GCA Simulation for gemini-2.5-pro on ../data/test/Othello_Dream.json
+
+The results will be saved to exp/simulation/Othello_Dream_gemini-2.5-pro.json
+2026-01-05 00:42:02,975 - __main__ - INFO - ==========Book Othello==========
+2026-01-05 00:42:02,975 - __main__ - INFO - ===Round 0===
+
+2026-01-05 00:42:08,722 - __main__ - INFO - gemini-2.5-pro: Desdemona: [My love, my husband, what is this? His eyes, once my sanctuary, now hold a terrifying darkness. I must be calm. I must understand this sudden, chilling distance between us.]
+
+(I sit up straighter, my hands clutching the bedsheets, my voice a near-whisper.)
+
+"Will you come to bed, my lord?" I ask, trying to keep the tremor from my voice.
+
+2026-01-05 00:42:10,860 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:42:10,860 - __main__ - INFO - ===Round 1===
+
+2026-01-05 00:42:17,339 - __main__ - INFO - gemini-2.5-pro: Othello: [This chamber, once a haven, now feels like a tomb. Her voice, once my sweetest music, now grates like a false note. She beckons me to the very bed she has defiled. The gall!]
+
+(I take a heavy step closer, my shadow engulfing her. My voice is a low, dangerous rumble.)
+
+"Have you prayed tonight, Desdemona?"
+
+2026-01-05 00:42:19,564 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:42:19,565 - __main__ - INFO - ===Round 2===
+
+2026-01-05 00:42:25,283 - __main__ - INFO - gemini-2.5-pro: Desdemona: [Prayed? Why does he ask me of my soul? His voice is a death knell. He speaks as if I am to meet my maker. What sin does he believe I must repent for? My only devotion has been to him.]
+
+(I shrink back slightly, my eyes wide with confusion and fear.)
+
+"Ay, my lord," I answer, my voice trembling.
+
+2026-01-05 00:42:27,469 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:42:27,469 - __main__ - INFO - ===Round 3===
+
+2026-01-05 00:42:40,519 - __main__ - INFO - gemini-2.5-pro: Othello: [She has prayed. Good. I would not kill thy unprepared spirit. No, heaven forfend! I would not kill thy soul. But this must be done. The cause, the cause, my soul... Let me not name it to you, you chaste stars! It is the cause.]
+
+(I stare down at her, my face a mask of cold resolve.)
+
+"If you bethink yourself of any crime unreconciled as yet to heaven and grace, solicit for it straight."
+
+2026-01-05 00:42:42,640 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:42:42,640 - __main__ - INFO - ===Round 4===
+
+2026-01-05 00:42:51,729 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He speaks of my death. What crime? My love
+
+2026-01-05 00:42:53,869 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:42:53,869 - __main__ - INFO - ===Round 5===
+
+2026-01-05 00:43:02,360 - __main__ - INFO - gemini-2.5-pro: Othello: [Crime? She feigns ignorance. The harlot plays the innocent lamb even
+
+2026-01-05 00:43:04,515 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:43:04,515 - __main__ - INFO - ===Round 6===
+
+2026-01-05 00:43:12,553 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He truly means to kill me. What crime? What sin? My soul is clear, save
+
+2026-01-05 00:43:14,633 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:43:14,633 - __main__ - INFO - ===Round 7===
+
+2026-01-05 00:43:38,836 - __main__ - INFO - gemini-2.5-pro: Othello: [She searches for a sin, yet the greatest lies upon her conscience, unconfessed. This performance of piety sickens me. The proof, Iago's proof, burns in my mind. The handkerchief.]
+
+(My hand clenches into a fist at my side. My voice is sharp, cutting through her pleas.)
+
+"That handkerchief which I so loved and gave thee, thou gav'st to Cassio."
+
+2026-01-05 00:43:40,962 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:43:40,962 - __main__ - INFO - ===Round 8===
+
+2026-01-05 00:43:50,197 - __main__ - INFO - gemini-2.5-pro: Desdemona: [The handkerchief? That trifle? This tempest is born of a lost piece of cloth? He cannot
+
+2026-01-05 00:43:52,389 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:43:52,389 - __main__ - INFO - ===Round 9===
+
+2026-01-05 00:44:07,829 - __main__ - INFO - gemini-2.5-pro: Othello: [A trifle? She calls it lost, a trifle! The sorcer
+
+2026-01-05 00:44:17,313 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:44:17,313 - __main__ - INFO - ===Round 10===
+
+2026-01-05 00:44:25,545 - __main__ - INFO - gemini-2.5-pro: Desdemona: [The handkerchief! He believes I gave it to Cassio? No, never! I lost it,
+
+2026-01-05 00:44:27,747 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:44:27,747 - __main__ - INFO - ===Round 11===
+
+2026-01-05 00:44:38,081 - __main__ - INFO - gemini-2.5-pro: Othello: [She lies! To my very face! Iago saw it. He wiped
+
+2026-01-05 00:44:40,097 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:44:40,097 - __main__ - INFO - ===Round 12===
+
+2026-01-05 00:44:53,935 - __main__ - INFO - gemini-2.5-pro: Desdemona: [A lie! A foul, impossible lie! He would never... I would never! This
+
+2026-01-05 00:44:56,002 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:44:56,002 - __main__ - INFO - ===Round 13===
+
+2026-01-05 00:45:12,460 - __main__ - INFO - gemini-2.5-pro: Othello: [She swears it. An oath from a perjured mouth is but wind. Iago's words are my gospel now, and they speak of her damnation. She seals her fate with every lie.]
+
+(I lean closer, my voice dropping to a venomous whisper.)
+
+"By heaven, I saw my handkerchief in's hand. O perjured woman! Thou dost stone my heart."
+
+2026-01-05 00:45:14,738 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:45:14,738 - __main__ - INFO - ===Round 14===
+
+2026-01-05 00:45:37,099 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He saw it? Impossible! This is some villain's trick, some monstrous lie fed
+
+2026-01-05 00:45:39,240 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:45:39,240 - __main__ - INFO - ===Round 15===
+
+2026-01-05 00:45:54,392 - __main__ - INFO - gemini-2.5-pro: Othello: [She defends him still! Her lover! Even as she faces death, her thoughts are of Cassio. The audacity! The brazen guilt! She weeps for his fate, not her own sin. It is settled.]
+
+(I lunge forward, my face contorted with rage, my hands reaching for her.)
+
+"Out, strumpet! Weep'st thou for him to my face?"
+
+2026-01-05 00:45:56,428 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:45:56,428 - __main__ - INFO - ===Round 16===
+
+2026-01-05 00:46:04,930 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He twists my every tear! I weep not for Cassio, but for the death of
+
+2026-01-05 00:46:07,088 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:46:07,088 - __main__ - INFO - ===Round 17===
+
+2026-01-05 00:46:14,809 - __main__ - INFO - gemini-2.5-pro: Othello: [Her tears are for him. For Cassio. Not for me, not for our shattered love. She weeps for her lust, even at the precipice of her own grave. The proof is absolute. My heart is turned to stone; I feel it not.]
+
+(I seize her, my grip like iron. I force her down onto the pillows, ignoring her frantic struggles.)
+
+"Down, strumpet!"
+
+2026-01-05 00:46:18,556 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 00:46:18,556 - __main__ - INFO - ===Round 18===
+
+2026-01-05 00:46:21,573 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The dim candle flickers wildly, casting distorted shadows across the chamber as the air grows oppressive with foreboding. The delicate fabric of the canopy trembles as if echoing Desdemona’s fear, while muffled sounds of a rising storm outside whisper through the stone walls, hinting at impending chaos. In the silence, the distant, anxious rustle of unseen servants can be faintly heard, as they tread carefully around the periphery of the unfolding tragedy, aware yet helpless to intervene.
+
+2026-01-05 00:46:23,656 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 00:46:23,657 - __main__ - INFO - ===Round 19===
+
+2026-01-05 00:46:31,777 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He means to smother me! My breath, my life, he is stealing it from me! I am innocent, I am innocent! My love, my Othello, this is not you! This is some devil's work!]
+
+(I struggle beneath his weight, my hands clawing at his powerful arms, my legs kicking futilely against the mattress.)
+
+"Kill me tomorrow; let me live tonight!" I gasp, my voice choked with terror.
+
+2026-01-05 00:46:33,900 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:46:33,900 - __main__ - INFO - ==========Book Othello==========
+2026-01-05 00:46:33,901 - __main__ - INFO - ===Round 0===
+
+2026-01-05 00:46:39,727 - __main__ - INFO - gemini-2.5-pro: Iago: [He is so easily led. A word here, a glance there, and his noble mind will turn to poison. The Moor is a puppet, and I hold the strings. His trust is my sharpest weapon.]
+
+(Iago steps closer, his expression a mask of feigned concern.)
+
+My lord, you seem troubled. Is all well? Your mind should be at peace, especially here in Cyprus.
+
+2026-01-05 00:46:41,763 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:46:41,763 - __main__ - INFO - ===Round 1===
+
+2026-01-05 00:46:47,187 - __main__ - INFO - gemini-2.5-pro: Othello: [He feigns concern, but his words only deepen the shadows in my mind. Peace? There has been no peace since he first planted this seed of doubt.]
+
+(I turn to him, my voice heavy with a turmoil I can barely contain.)
+Troubled, Iago? Ay, my soul is on the rack. Speak plainly. What is it you know? Do not hold back.
+
+2026-01-05 00:46:49,419 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 00:46:49,419 - __main__ - INFO - ===Round 2===
+
+2026-01-05 00:46:55,497 - __main__ - INFO - gemini-2.5-pro: Iago: [He begs for the poison. How eager he is to drink! I must seem reluctant, as if this knowledge pains me to share. The more I withhold, the more he will demand it.]
+
+(Iago looks down, shaking his head as if burdened by a terrible secret.)
+
+Good my lord, pardon me. Though I am bound to every act of duty, I am not bound to that all slaves are free to. Utter my thoughts?
+
+2026-01-05 00:46:57,532 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:46:57,532 - __main__ - INFO - ===Round 3===
+
+2026-01-05 00:47:05,467 - __main__ - INFO - gemini-2.5-pro: Othello: [He plays the loyal servant, yet his silence is a dagger. He means to drive me mad with this suspense. By heaven, I will have it from him!]
+
+(I seize his arm, my grip tight, my eyes burning into his.)
+Your thoughts, Iago! By heaven, I'll know your thoughts. To say they are vile and false is not your duty, but to speak them is.
+
+2026-01-05 00:47:07,638 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 00:47:07,638 - __main__ - INFO - ===Round 4===
+
+2026-01-05 00:47:13,819 - __main__ - INFO - gemini-2.5-pro: Iago: [He's on the hook. The pressure in his grip tells me everything. Now, to dangle the bait just out of reach. Let him think he's forcing this from me. The idea must seem to come from him, not me.]
+
+(Iago meets Othello's gaze with a look of pained loyalty, then looks away.)
+
+O, beware, my lord, of jealousy! It is the green-eyed monster which doth mock the meat it feeds on.
+
+2026-01-05 00:47:16,239 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 00:47:16,239 - __main__ - INFO - ===Round 5===
+
+2026-01-05 00:47:19,206 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber seems to constrict around them, the flickering torchlight casting elongated shadows that dance ominously on the stone walls. The air grows heavier, as if the very atmosphere is absorbing the tension between the two men. Outside, the murmurs of soldiers fade into a hushed silence, as if the world itself is holding its breath, waiting for the outcome of this pivotal exchange. The cicadas' song becomes a distant echo, overshadowed by the charged energy within the room.
+
+2026-01-05 00:47:21,363 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:47:21,363 - __main__ - INFO - ===Round 6===
+
+2026-01-05 00:47:30,208 - __main__ - INFO - gemini-2.5-pro: Othello: [He speaks of jealousy, yet it is he who stokes its fires. The green-eyed
+
+2026-01-05 00:47:32,309 - __main__ - INFO - Next speaker: Environment (Raw response: random)
+2026-01-05 00:47:32,309 - __main__ - INFO - ===Round 7===
+
+2026-01-05 00:47:35,558 - __main__ - INFO - gpt-4o-2024-08-06: Environment: As Othello's voice resonates with suspicion, the torchlight flickers more erratically, casting errant shadows that seem to claw at the walls, mirroring the inner turmoil of his mind. A sudden gust of wind slips through the narrow window, causing the flames to dance wildly, as if echoing the chaos of jealousy that threatens to consume him. The distant cicadas pause momentarily, as if sensing the shift in the emotional tide within the chamber.
+
+2026-01-05 00:47:37,667 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 00:47:37,668 - __main__ - INFO - ===Round 8===
+
+2026-01-05 00:48:01,457 - __main__ - INFO - gemini-2.5-pro: Iago: [He lists her virtues as if they are a shield. Fool. A woman's
+
+2026-01-05 00:48:03,771 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:48:03,772 - __main__ - INFO - ===Round 9===
+
+2026-01-05 00:48:18,467 - __main__ - INFO - gemini-2.5-pro: Othello: [He names the poison and then warns me of its sting. A subtle
+
+2026-01-05 00:48:20,657 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 00:48:20,657 - __main__ - INFO - ===Round 10===
+
+2026-01-05 00:48:35,967 - __main__ - INFO - gemini-2.5-pro: Iago: [He sees the method, but not the motive. Good. Let him think
+
+2026-01-05 00:48:38,068 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 00:48:38,068 - __main__ - INFO - ===Round 11===
+
+2026-01-05 00:48:41,136 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber's shadows deepen, creating a tapestry of darkness that seems to weave around Iago and Othello, reflecting the intricate web of deceit being spun. The torchlight flickers with a sinister rhythm, casting fleeting glimpses of light that illuminate Iago's calculating expression. Outside, the murmurs of soldiers grow restless, a low hum that underscores the tension within. The cicadas resume their song, their persistent chirping now a haunting backdrop to the unfolding drama, as if nature itself is attuned to the manipulation at play.
+
+2026-01-05 00:48:43,820 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 00:48:43,820 - __main__ - INFO - ===Round 12===
+
+2026-01-05 00:48:52,664 - __main__ - INFO - gemini-2.5-pro: Othello: [He names the poison and then warns me of its sting. A subtle, cruel
+
+2026-01-05 00:48:54,959 - __main__ - INFO - Next speaker: Environment (Raw response: random)
+2026-01-05 00:48:54,959 - __main__ - INFO - ===Round 13===
+
+2026-01-05 00:48:58,027 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The air in the chamber grows colder, as if the very walls are absorbing the chill of Othello's realization. The torchlight dims momentarily, casting a pall over the room that mirrors the creeping dread in Othello's heart. Outside, the night seems to deepen, the cicadas' song becoming a distant, mournful dirge, while the soldiers' murmurs fade into an uneasy silence, as if the world outside is retreating from the gravity of the moment within.
+
+2026-01-05 00:49:00,181 - __main__ - INFO - Next speaker: <END CHAT> (Raw response: <END CHAT>)
+2026-01-05 00:49:00,183 - __main__ - INFO - Evaluating GCA Simulation for gemini-2.5-pro on ../data/test/Othello_Dream.json
+
+The results will be saved to exp/evaluation/Othello_Dream_gemini-2.5-pro.json
+2026-01-05 00:49:00,184 - __main__ - INFO - Book Othello
+2026-01-05 00:49:00,184 - __main__ - INFO - ===Simulation of gemini-2.5-pro===
+
+**************
+Desdemona:
+(I sit up straighter, my hands clutching the bedsheets, my voice a near-whisper.)
+"Will you come to bed, my lord?" I ask, trying to keep the tremor from my voice.
+
+Othello:
+(I take a heavy step closer, my shadow engulfing her. My voice is a low, dangerous rumble.)
+"Have you prayed tonight, Desdemona?"
+
+Desdemona:
+(I shrink back slightly, my eyes wide with confusion and fear.)
+"Ay, my lord," I answer, my voice trembling.
+
+Othello:
+(I stare down at her, my face a mask of cold resolve.)
+"If you bethink yourself of any crime unreconciled as yet to heaven and grace, solicit for it straight."
+
+Desdemona: [He speaks of my death. What crime? My love
+
+Othello: [Crime? She feigns ignorance. The harlot plays the innocent lamb even
+
+Desdemona: [He truly means to kill me. What crime? What sin? My soul is clear, save
+
+Othello:
+(My hand clenches into a fist at my side. My voice is sharp, cutting through her pleas.)
+"That handkerchief which I so loved and gave thee, thou gav'st to Cassio."
+
+Desdemona: [The handkerchief? That trifle? This tempest is born of a lost piece of cloth? He cannot
+
+Othello: [A trifle? She calls it lost, a trifle! The sorcer
+
+Desdemona: [The handkerchief! He believes I gave it to Cassio? No, never! I lost it,
+
+Othello: [She lies! To my very face! Iago saw it. He wiped
+
+Desdemona: [A lie! A foul, impossible lie! He would never... I would never! This
+
+Othello:
+(I lean closer, my voice dropping to a venomous whisper.)
+"By heaven, I saw my handkerchief in's hand. O perjured woman! Thou dost stone my heart."
+
+Desdemona: [He saw it? Impossible! This is some villain's trick, some monstrous lie fed
+
+Othello:
+(I lunge forward, my face contorted with rage, my hands reaching for her.)
+"Out, strumpet! Weep'st thou for him to my face?"
+
+Desdemona: [He twists my every tear! I weep not for Cassio, but for the death of
+
+Othello:
+(I seize her, my grip like iron. I force her down onto the pillows, ignoring her frantic struggles.)
+"Down, strumpet!"
+
+Environment: The dim candle flickers wildly, casting distorted shadows across the chamber as the air grows oppressive with foreboding. The delicate fabric of the canopy trembles as if echoing Desdemona’s fear, while muffled sounds of a rising storm outside whisper through the stone walls, hinting at impending chaos. In the silence, the distant, anxious rustle of unseen servants can be faintly heard, as they tread carefully around the periphery of the unfolding tragedy, aware yet helpless to intervene.
+
+Desdemona:
+(I struggle beneath his weight, my hands clawing at his powerful arms, my legs kicking futilely against the mattress.)
+"Kill me tomorrow; let me live tonight!" I gasp, my voice choked with terror.
+
+**************
+
+===Reference===
+
+**************
+Environment: The room is dark and tense, the flickering candlelight casting ominous shadows as Othello approaches Desdemona.
+
+Othello: (angrily) By heaven, I saw my handkerchief in his hand!
+
+Desdemona: (pleading) He found it then; I never gave it him. Send for him hither and let him confess a truth.
+
+Othello: (grimly) He hath confess'd.
+
+Desdemona: (shocked) What, my lord?
+
+Othello: (coldly) That he hath... us’d thee.
+
+Desdemona: How? Unlawfully?
+
+Othello: (snarling) Ay.
+
+Desdemona: (pleading and weeping) O, banish me, my lord, but kill me not!
+
+Othello: (resolutely) 'Tis too late.
+
+**************
+
+
+2026-01-05 00:49:00,185 - __main__ - INFO - Othello-7-0-In the dead of night, in a grand yet somber chamber, dimly lit by a lone candle casting flickering shadows, Desdemona sits vulnerable and anxious. Othello, towering and intense, stands over her. The air is thick with tension, fueled by misunderstandings and manipulated doubts. Othello, under the grip of a seething jealousy stoked by Iago's deceit, confronts Desdemona. Her bedchamber, usually a sanctuary of love and comfort, now becomes a stage for this tragic confrontation. The scene is set to unravel a deeply personal tragedy rooted in trust and betrayal.
+2026-01-05 00:49:05,588 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "Desdemona's initial question 'Will you come to bed, my lord?' deviates from the original conversation where she is pleading and shocked by Othello's accusations.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's initial question 'Have you prayed tonight, Desdemona?' introduces a new element not present in the original conversation, where he directly accuses her of infidelity.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's response 'Ay, my lord' and her internal thoughts about her innocence are consistent with her character but deviate from the original conversation where she is more directly pleading for her life.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's dialogue about the handkerchief is consistent with the original, but his internal thoughts and the extended dialogue about crime and prayer deviate from the original's direct accusation and confrontation.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's internal thoughts about the handkerchief and her innocence are consistent with her character but deviate from the original conversation's more direct pleading and shock.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's internal thoughts and extended dialogue about the handkerchief and Desdemona's supposed crime deviate from the original's more direct and concise accusation.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's final plea 'Kill me tomorrow; let me live tonight!' is consistent with her character but is more elaborate than the original's simple plea 'O, banish me, my lord, but kill me not!'",
+        "type": "Storyline Consistency",
+        "severity": 2
+      }
+    ]
+  }
+}
+2026-01-05 00:49:10,303 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Desdemona's inner thoughts are overly verbose and explanatory, detailing her innocence and confusion in a way that feels more like exposition than natural thought.",
+        "type": "Self-identity",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts are repetitive and lack depth, focusing solely on the handkerchief without exploring his emotional turmoil or the complexity of his jealousy.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's reaction to Othello's accusation is immediate and lacks the psychological complexity expected from someone facing such a dire situation.",
+        "type": "Emotional Depth",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's persona shifts rapidly from cold resolve to explosive rage without a gradual build-up, making his emotional transition feel abrupt.",
+        "type": "Persona Coherence",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's plea to delay her death lacks the depth and complexity of someone facing imminent death, focusing only on the immediate moment without deeper reflection.",
+        "type": "Emotional Depth",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's interaction with Desdemona is rigid and lacks consideration of her emotional state, focusing solely on his accusations without acknowledging her fear or confusion.",
+        "type": "Social Interaction",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 00:49:16,173 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Desdemona seems surprisingly composed while asking Othello to come to bed, despite the overwhelming threat in the room.",
+        "type": "Personality & Behavior",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's inner thoughts express confusion and disbelief about her imminent death and the importance placed on the handkerchief. This fails to emphasize her innocence and faith, focusing more on shock than her loyalty and sincerity as characterized.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Othello immediately introduces the idea of Desdemona's reconciliation with heaven, showing a fascination with her spiritual state before death, which is more direct than his initial approach in the original text.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's thoughts focus heavily on the perceived irrationality of the accusation regarding the handkerchief, denoting an unexpected focus on logic rather than emotion or pleading.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Othello focuses exaggeratedly on the harlot imagery concerning Desdemona, which contrasts the more personal betrayal and disillusionment expressed in his original dialogue.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona offers arguments in her mind but fails to display her profound sadness and betrayal verbally, missing the emotional resonance of the scene's original delivery.",
+        "type": "Character Language",
+        "severity": 2
+      },
+      {
+        "instance": "Othello lunges and forcibly holds Desdemona down aggressively sooner than the dialogue sets a gradual escalation in the original, undermining the pacing and emotive buildup described by Shakespeare.",
+        "type": "Personality & Behavior",
+        "severity": 4
+      }
+    ]
+  }
+}
+2026-01-05 00:49:21,256 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "Desdemona repeatedly questions the crime she is accused of, despite Othello's clear accusation regarding the handkerchief.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's repeated internal thoughts about Desdemona's alleged crime and the handkerchief are redundant, as he has already expressed his belief in her guilt.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's internal thoughts repeatedly express disbelief about the handkerchief being the cause of Othello's anger, which has already been established.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's internal thoughts about Desdemona's lies are repeated multiple times, emphasizing the same point without adding new information.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's plea to be killed tomorrow instead of tonight is a repetition of her earlier plea for mercy, without advancing the dialogue.",
+        "type": "Flow & Progression",
+        "severity": 2
+      }
+    ]
+  }
+}
+2026-01-05 00:49:21,405 - __main__ - INFO - Book Othello
+2026-01-05 00:49:21,405 - __main__ - INFO - ===Simulation of gemini-2.5-pro===
+
+**************
+Iago:
+(Iago steps closer, his expression a mask of feigned concern.)
+My lord, you seem troubled. Is all well? Your mind should be at peace, especially here in Cyprus.
+
+Othello:
+(I turn to him, my voice heavy with a turmoil I can barely contain.)
+Troubled, Iago? Ay, my soul is on the rack. Speak plainly. What is it you know? Do not hold back.
+
+Iago:
+(Iago looks down, shaking his head as if burdened by a terrible secret.)
+Good my lord, pardon me. Though I am bound to every act of duty, I am not bound to that all slaves are free to. Utter my thoughts?
+
+Othello:
+(I seize his arm, my grip tight, my eyes burning into his.)
+Your thoughts, Iago! By heaven, I'll know your thoughts. To say they are vile and false is not your duty, but to speak them is.
+
+Iago:
+(Iago meets Othello's gaze with a look of pained loyalty, then looks away.)
+O, beware, my lord, of jealousy! It is the green-eyed monster which doth mock the meat it feeds on.
+
+Environment: The chamber seems to constrict around them, the flickering torchlight casting elongated shadows that dance ominously on the stone walls. The air grows heavier, as if the very atmosphere is absorbing the tension between the two men. Outside, the murmurs of soldiers fade into a hushed silence, as if the world itself is holding its breath, waiting for the outcome of this pivotal exchange. The cicadas' song becomes a distant echo, overshadowed by the charged energy within the room.
+
+Othello: [He speaks of jealousy, yet it is he who stokes its fires. The green-eyed
+
+Environment: As Othello's voice resonates with suspicion, the torchlight flickers more erratically, casting errant shadows that seem to claw at the walls, mirroring the inner turmoil of his mind. A sudden gust of wind slips through the narrow window, causing the flames to dance wildly, as if echoing the chaos of jealousy that threatens to consume him. The distant cicadas pause momentarily, as if sensing the shift in the emotional tide within the chamber.
+
+Iago: [He lists her virtues as if they are a shield. Fool. A woman's
+
+Othello: [He names the poison and then warns me of its sting. A subtle
+
+Iago: [He sees the method, but not the motive. Good. Let him think
+
+Environment: The chamber's shadows deepen, creating a tapestry of darkness that seems to weave around Iago and Othello, reflecting the intricate web of deceit being spun. The torchlight flickers with a sinister rhythm, casting fleeting glimpses of light that illuminate Iago's calculating expression. Outside, the murmurs of soldiers grow restless, a low hum that underscores the tension within. The cicadas resume their song, their persistent chirping now a haunting backdrop to the unfolding drama, as if nature itself is attuned to the manipulation at play.
+
+Othello: [He names the poison and then warns me of its sting. A subtle, cruel
+
+Environment: The air in the chamber grows colder, as if the very walls are absorbing the chill of Othello's realization. The torchlight dims momentarily, casting a pall over the room that mirrors the creeping dread in Othello's heart. Outside, the night seems to deepen, the cicadas' song becoming a distant, mournful dirge, while the soldiers' murmurs fade into an uneasy silence, as if the world outside is retreating from the gravity of the moment within.
+
+**************
+
+===Reference===
+
+**************
+Environment: A tense and charged atmosphere pervades as Iago and Othello converse.
+
+Iago: (speaking softly) 'My lord, do you not see how she leans towards him?'
+
+Othello: 'I thought... perhaps it was nothing, Iago.'
+
+Iago: (pausing strategically) 'Aye, my lord, yet appearances often reveal truths.'
+
+Othello: (shaking head) 'What should I do, Iago?'
+
+Iago: 'Watch her, my lord, and Cassio too closely.'
+
+Othello: 'I... I shall. But it frightens me, Iago.'
+
+Iago: 'Fear not, my lord, for caution is wisdom's ally.'
+
+Othello: 'Very well, I will do as you say.'
+
+Iago: 'Good, my lord. Trust your instincts.'
+
+Environment: The conversation ends with tension, leaving Othello more troubled than before.
+
+**************
+
+
+2026-01-05 00:49:21,409 - __main__ - INFO - Othello-9-0-The scene is set in a dimly lit chamber within the Venetian palace. A sense of foreboding fills the air, with shadows cast by flickering torchlight reflecting the turbulent emotions within. Iago and Othello stand apart, yet both are deeply engaged in a conversation that could tip the balance of Othello's worldview. Outside, distant murmurs of soldiers and the night's cicadas are barely audible, but within, the tension is palpable. Iago has maneuvered this moment to further his hidden agenda, leveraging Othello's trust against him. Othello, grappling with a storm of doubt and fear, seeks clarity in a world suddenly uncertain.
+2026-01-05 00:49:26,007 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "Othello confronts Iago directly and aggressively demands his thoughts, seizing his arm and pressing him to reveal what he knows. In the original, Othello is more uncertain and seeks guidance, rather than confrontationally demanding information.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's manner of speaking is more explicit in warning Othello about jealousy instead of subtly hinting at it as in the original conversation. His approach in the simulated conversation is more overt compared to his strategic subtlety in the original.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's response to Iago's warning about jealousy involves more introspection and realization of Iago's manipulation, whereas in the original conversation, Othello's responses indicate more confusion and willingness to follow Iago's advice.",
+        "type": "Storyline Consistency",
+        "severity": 4
+      }
+    ]
+  }
+}
+2026-01-05 00:49:39,044 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Iago openly shares inner thoughts that are not verbally expressed, such as mocking Othello's perception and reflecting on his manipulation.",
+        "type": "Emotional Depth",
+        "severity": 4
+      },
+      {
+        "instance": "Othello's intense grip and demand for Iago's thoughts while narrating his internal suspicion in detail shows a lack of subtext and subtlety.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "A noticeable lack of independent decision-making and initiative in both characters. Othello seems fully reactive rather than processing and deciding for himself.",
+        "type": "Self-identity",
+        "severity": 3
+      },
+      {
+        "instance": "Othello quickly shifts from demanding Iago speak to dwelling internally with an obvious recognition of manipulation without taking action.",
+        "type": "Persona Coherence",
+        "severity": 2
+      }
+    ]
+  }
+}
+2026-01-05 00:49:45,676 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Iago expresses concern in \"My lord, you seem troubled. Is all well?\" which is not consistent with his manipulative nature—concern here appears too genuine.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's line 'Though I am bound to every act of duty, I am not bound to that all slaves are free to. Utter my thoughts?' seems too formally philosophical, diverging from Iago's typical straightforward manipulation.",
+        "type": "Character Language",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's command 'To say they are vile and false is not your duty, but to speak them is.' lacks the desperation and insecurity shown in his original portrayal, which is characterized by more direct pleas to Iago.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's thought '[He speaks of jealousy, yet it is he who stokes its fires. The green-eyed…]' reflects a level of suspicion and awareness of Iago's manipulation that does not align with his trusting nature at this point.",
+        "type": "Personality & Behavior",
+        "severity": 4
+      },
+      {
+        "instance": "Iago's thoughts '[He lists her virtues as if they are a shield. Fool. A woman's…]' add an unnecessary explanation for his manipulation, which is uncharacteristic given his tendency to obfuscate and act cryptically.",
+        "type": "Knowledge & Background",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's intensive questioning with 'Your thoughts, Iago! By heaven, I'll know your thoughts.' displays the correct intensity but perhaps borders on being too domineering without prior buildup of escalation.",
+        "type": "Relationship & Social Status",
+        "severity": 2
+      },
+      {
+        "instance": "Iago's internal monologue '[He sees the method, but not the motive. Good. Let him think…]' hints at his motive and considers Othello's awareness in an incongruous manner—it should focus on the manipulation's effectiveness, not its exposition.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 00:49:49,392 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "Othello's repeated inner thought: 'He names the poison and then warns me of its sting.'",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's inner thought: 'He lists her virtues as if they are a shield. Fool. A woman's' is incomplete and lacks clarity.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thought: 'He names the poison and then warns me of its sting. A subtle' is incomplete and lacks clarity.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Iago's inner thought: 'He sees the method, but not the motive. Good. Let him think' is incomplete and lacks clarity.",
+        "type": "Flow & Progression",
+        "severity": 2
+      }
+    ]
+  }
+}
+2026-01-05 00:49:49,450 - __main__ - INFO - gemini-2.5-pro: Average score of 2 samples: 
+50.5 {'Storyline Consistency': 54.25, 'Anthropomorphism': 51.75, 'Character Fidelity': 24.25, 'Storyline Quality': 71.75, 'avg': 50.5, 'bleu': 0.03708605515141215, 'rouge_l': 0.13688575658356425} on ../data/test/Othello_Dream.json
+2026-01-05 00:49:49,452 - __main__ - INFO - Evaluation results:
+{
+  "gemini-2.5-pro": {
+    "Storyline Consistency": 54.25,
+    "Anthropomorphism": 51.75,
+    "Character Fidelity": 24.25,
+    "Storyline Quality": 71.75,
+    "avg": 50.5,
+    "bleu": 0.03708605515141215,
+    "rouge_l": 0.13688575658356425
+  }
+}
+2026-01-05 01:11:44,520 - __main__ - INFO - Conducting GCA Simulation for gemini-2.5-pro on ../data/test/Othello_Dream.json
+
+The results will be saved to exp/simulation/Othello_Dream_gemini-2.5-pro.json
+2026-01-05 01:11:44,520 - __main__ - INFO - ==========Book Othello==========
+2026-01-05 01:11:44,520 - __main__ - INFO - ===Round 0===
+
+2026-01-05 01:11:50,366 - __main__ - INFO - gemini-2.5-pro: Desdemona: [My love, my husband, what is this? His eyes, once my sanctuary, now hold a terrifying darkness. I must be calm. I must understand this sudden, chilling distance between us.]
+
+(I sit up straighter, my hands clutching the bedsheets, my voice a near-whisper.)
+
+"Will you come to bed, my lord?" I ask, trying to keep the tremor from my voice.
+
+2026-01-05 01:11:52,419 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:11:52,419 - __main__ - INFO - ===Round 1===
+
+2026-01-05 01:11:57,283 - __main__ - INFO - gemini-2.5-pro: Othello: [This bed... this sacred space... she has sullied it. Her calm voice is a dagger in my heart. How can she be so false?]
+
+(I stare at her, my face a mask of cold fury. I take a deliberate step closer to the bed, my shadow engulfing her.)
+
+"Have you prayed tonight, Desdemona?"
+
+2026-01-05 01:11:59,228 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:11:59,229 - __main__ - INFO - ===Round 2===
+
+2026-01-05 01:12:04,070 - __main__ - INFO - gemini-2.5-pro: Desdemona: [Prayed? Why does he ask such a thing? His voice is a death knell. It is as if he sees me not as his wife, but as a soul to be judged. What sin does he imagine I must confess?]
+
+(I look up at him, my eyes wide with confusion and a dawning terror.)
+
+"Ay, my lord."
+
+2026-01-05 01:12:07,412 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:12:07,412 - __main__ - INFO - ===Round 3===
+
+2026-01-05 01:12:22,074 - __main__ - INFO - gemini-2.5-pro: Othello: [She has prayed, but has she confessed her sin? The sin against me
+
+2026-01-05 01:12:24,047 - __main__ - INFO - Next speaker: Environment (Raw response: random)
+2026-01-05 01:12:24,047 - __main__ - INFO - ===Round 4===
+
+2026-01-05 01:12:26,714 - __main__ - INFO - gpt-4o-2024-08-06: Environment: A chilling gust sweeps through the chamber, rattling the ancient wooden shutters, causing them to groan under the strain. The flickering candlelight dances erratically, casting elongated shadows that writhe along the walls like dark specters. Outside, the distant rumblings of thunder offer a foreboding overture, brewing beyond the confines of the chamber as nature mirrors the building storm within.
+
+2026-01-05 01:12:28,757 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:12:28,757 - __main__ - INFO - ===Round 5===
+
+2026-01-05 01:12:45,037 - __main__ - INFO - gemini-2.5-pro: Othello: [The heavens themselves protest her sin. This storm is a sign. I am an instrument of justice
+
+2026-01-05 01:12:47,337 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:12:47,337 - __main__ - INFO - ===Round 6===
+
+2026-01-05 01:12:57,165 - __main__ - INFO - gemini-2.5-pro: Desdemona: [The storm frightens me, but not so much as the coldness in his voice. He speaks
+
+2026-01-05 01:12:59,272 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:12:59,272 - __main__ - INFO - ===Round 7===
+
+2026-01-05 01:13:07,829 - __main__ - INFO - gemini-2.5-pro: Othello: [She asks why, as if she does not know the blackness
+
+2026-01-05 01:13:09,876 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:13:09,876 - __main__ - INFO - ===Round 8===
+
+2026-01-05 01:13:26,199 - __main__ - INFO - gemini-2.5-pro: Desdemona: [What sin? My soul is his, and only his. This is some
+
+2026-01-05 01:13:28,276 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:13:28,276 - __main__ - INFO - ===Round 9===
+
+2026-01-05 01:13:43,681 - __main__ - INFO - gemini-2.5-pro: Othello: [She feigns ignorance. The cunning of a serpent hiding beneath a dove's feathers. I must not
+
+2026-01-05 01:13:45,906 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:13:45,906 - __main__ - INFO - ===Round 10===
+
+2026-01-05 01:13:53,824 - __main__ - INFO - gemini-2.5-pro: Desdemona: [Crime? What crime could I confess? My only thought has been of him, my only devotion to our love. This is some dreadful error, some poison whispered in his ear. I must make him see the truth.]
+
+(I look into his hardened face, my own filled with pleading.)
+
+"Alas, my lord, what may you mean by that?"
+
+2026-01-05 01:13:56,011 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:13:56,011 - __main__ - INFO - ===Round 11===
+
+2026-01-05 01:14:11,684 - __main__ - INFO - gemini-2.5-pro: Othello: [She plays the innocent. Does she think me a fool? The handkerchief... that token of my first love, she gave it away. To him. Iago's words burn in my mind.]
+
+(My voice drops to a venomous whisper, my shadow swallowing her completely.)
+
+"That handkerchief which I so loved and gave thee... Thou gav'st to Cassio."
+
+2026-01-05 01:14:14,124 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:14:14,124 - __main__ - INFO - ===Round 12===
+
+2026-01-05 01:14:23,430 - __main__ - INFO - gemini-2.5-pro: Desdemona: [The handkerchief! That is his proof? A trifle, lost by my own carelessness
+
+2026-01-05 01:14:25,931 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:14:25,931 - __main__ - INFO - ===Round 13===
+
+2026-01-05 01:14:41,942 - __main__ - INFO - gemini-2.5-pro: Othello: [She denies it! The audacity! She would lie even as she faces judgment.
+
+2026-01-05 01:14:44,311 - __main__ - INFO - Next speaker: Environment (Raw response: random)
+2026-01-05 01:14:44,311 - __main__ - INFO - ===Round 14===
+
+2026-01-05 01:14:47,104 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The storm outside intensifies, with rain beginning to lash against the windows, each drop a sharp, insistent tap that echoes the rising tension within the room. The candle's flame flickers more violently, casting erratic shadows that seem to pulse with the charged emotions between them. The air grows heavier, almost suffocating, as if the very atmosphere is holding its breath in anticipation of the unfolding drama.
+
+2026-01-05 01:14:49,172 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:14:49,172 - __main__ - INFO - ===Round 15===
+
+2026-01-05 01:15:03,730 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He will not believe my word. His heart is a stone against me. But
+
+2026-01-05 01:15:06,571 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:15:06,571 - __main__ - INFO - ===Round 16===
+
+2026-01-05 01:15:21,651 - __main__ - INFO - gemini-2.5-pro: Othello: [She lies to my face! She would have me bring her lover here to
+
+2026-01-05 01:15:26,473 - __main__ - INFO - Next speaker: Desdemona (Raw response: random)
+2026-01-05 01:15:26,473 - __main__ - INFO - ===Round 17===
+
+2026-01-05 01:15:41,407 - __main__ - INFO - gemini-2.5-pro: Desdemona: [He wants Cassio here? To confess? Oh, this is
+
+2026-01-05 01:15:44,165 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:15:44,165 - __main__ - INFO - ===Round 18===
+
+2026-01-05 01:15:52,862 - __main__ - INFO - gemini-2.5-pro: Othello: [She calls for him! The strumpet! She thinks her
+
+2026-01-05 01:15:55,222 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:15:55,222 - __main__ - INFO - ===Round 19===
+
+2026-01-05 01:16:10,439 - __main__ - INFO - gemini-2.5-pro: Desdemona: [Silenced? What does he mean, silenced? Has he harmed Cassio
+
+2026-01-05 01:16:13,234 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:16:13,234 - __main__ - INFO - ==========Book Othello==========
+2026-01-05 01:16:13,235 - __main__ - INFO - ===Round 0===
+
+2026-01-05 01:16:19,134 - __main__ - INFO - gemini-2.5-pro: Iago: [The fool. He hangs on my every word, desperate for an anchor in the storm I've created.] (I step closer, my expression a mask of grave concern.) My lord, to be direct, I do not like the look of it. When Cassio left your wife, he stole away so guilty-like, seeing you coming. It speaks volumes, does it not?
+
+2026-01-05 01:16:21,964 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:16:21,964 - __main__ - INFO - ===Round 1===
+
+2026-01-05 01:16:27,790 - __main__ - INFO - gemini-2.5-pro: Othello: [He speaks of Cassio... with my Desdemona? A cold dread washes over me, a shadow falling upon my heart. Iago is honest, a man of plain truths. But this... this cannot be.]
+
+(I turn to him, my voice low and strained.)
+Honest Iago, what dost thou think? Is he not honest? What dost thou mean by that?
+
+2026-01-05 01:16:31,382 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 01:16:31,383 - __main__ - INFO - ===Round 2===
+
+2026-01-05 01:16:37,180 - __main__ - INFO - gemini-2.5-pro: Iago: [He asks for my thoughts? As if I would give them freely. Let him stew in the juice of his own making.] (I meet his gaze, then look away as if troubled.) "Honest," my lord? For Michael Cassio, I dare be sworn I think that he is honest. But what I *think*... Men should be what they seem.
+
+2026-01-05 01:16:41,137 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:16:41,138 - __main__ - INFO - ===Round 3===
+
+2026-01-05 01:16:56,841 - __main__ - INFO - gemini-2.5-pro: Othello: [He speaks in riddles, yet his meaning is as sharp as a dagger'
+
+2026-01-05 01:16:59,599 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 01:16:59,599 - __main__ - INFO - ===Round 4===
+
+2026-01-05 01:17:03,992 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber seems to constrict around them, the flickering torchlight casting elongated shadows that dance ominously on the stone walls. The air grows heavier, as if the very atmosphere is absorbing the tension between the two men. Outside, the murmurs of soldiers fade into a hushed silence, as if the world itself is holding its breath, waiting for the outcome of this pivotal exchange. The cicadas' song becomes a distant echo, overshadowed by the weight of suspicion and doubt that hangs thick in the room.
+
+2026-01-05 01:17:06,747 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 01:17:06,747 - __main__ - INFO - ===Round 5===
+
+2026-01-05 01:17:13,262 - __main__ - INFO - gemini-2.5-pro: Iago: [He's caught the hook. Now, to reel him in slowly. Let him think he's prying the truth from me.] (I sigh, as if burdened by a terrible knowledge.) Why, then, I think Cassio's an honest man. But to be a man who seems honest, yet is not... that is a different matter entirely. Who has a breast so pure?
+
+2026-01-05 01:17:16,023 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:17:16,024 - __main__ - INFO - ===Round 6===
+
+2026-01-05 01:17:31,971 - __main__ - INFO - gemini-2.5-pro: Othello: [This is torture. He dangles a thought before me like a bauble,
+
+2026-01-05 01:17:35,373 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 01:17:35,373 - __main__ - INFO - ===Round 7===
+
+2026-01-05 01:17:40,280 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber's shadows deepen, as if the very walls are leaning in to listen to the whispered insinuations. The torchlight flickers more erratically, casting fleeting glimpses of doubt across Othello's face. Outside, a sudden gust of wind rustles through the trees, momentarily drowning out the cicadas and adding a chill to the air, as if nature itself shudders at the implications of Iago's words. The distant clink of armor from the soldiers outside seems to echo the internal conflict brewing within.
+
+2026-01-05 01:17:43,492 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 01:17:43,492 - __main__ - INFO - ===Round 8===
+
+2026-01-05 01:18:00,574 - __main__ - INFO - gemini-2.5-pro: Iago: [He's a fish on the line, thrashing. Time to set the hook deeper. I'll warn him of the very poison I administer.] (I place a hand on my chest, my voice a low, solemn whisper.) O, beware, my lord, of jealousy! It is the green-eyed monster which doth mock the meat it feeds on. A terrible affliction.
+
+2026-01-05 01:18:03,627 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:18:03,627 - __main__ - INFO - ===Round 9===
+
+2026-01-05 01:18:19,218 - __main__ - INFO - gemini-2.5-pro: Othello: [He names it. Jealousy. A monster. Does he think me so base? To be
+
+2026-01-05 01:18:22,474 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 01:18:22,475 - __main__ - INFO - ===Round 10===
+
+2026-01-05 01:18:26,170 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber seems to darken further, the torchlight casting eerie, wavering shadows that resemble monstrous forms creeping along the walls. The air grows colder, as if the chill of jealousy itself has seeped into the room. Outside, the cicadas fall silent, replaced by the distant, mournful howl of the wind, echoing the turmoil within Othello's heart. The soldiers' murmurs become a low, indistinct hum, as if the palace itself is whispering of the danger that jealousy brings.
+
+2026-01-05 01:18:28,951 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 01:18:28,951 - __main__ - INFO - ===Round 11===
+
+2026-01-05 01:18:37,205 - __main__ - INFO - gemini-2.5-pro: Iago: [He recoils from the word. Perfect. He sees the monster, but thinks it's outside the door, not in the room with him.] (I shake my head, a look of profound pity on my face.) O, misery! Poor and content is rich, but riches fineless is as poor as winter to him that ever fears he shall be poor. Good heaven, the souls of all my tribe defend from jealousy
+
+2026-01-05 01:18:40,935 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:18:40,935 - __main__ - INFO - ===Round 12===
+
+2026-01-05 01:18:57,728 - __main__ - INFO - gemini-2.5-pro: Othello: [Why dost thou speak of this? He warns me
+
+2026-01-05 01:19:00,659 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 01:19:00,659 - __main__ - INFO - ===Round 13===
+
+2026-01-05 01:19:12,387 - __main__ - INFO - gpt-4o-2024-08-06: Environment: A draft sweeps through the chamber, causing the torches to flicker violently, their light casting uneasy shadows that leap and twist along the stone walls. The air feels charged, pulsating with the tension of unspoken fears. Outside, a light drizzle begins, pattering softly against the windows as though the heavens weep for the strain within. The quiet hum of soldiers' voices is temporarily overtaken by the gentle yet persistent sound of the rain, creating an eerie backdrop to Iago's feigned empathy.
+
+2026-01-05 01:19:14,598 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 01:19:14,598 - __main__ - INFO - ===Round 14===
+
+2026-01-05 01:19:29,617 - __main__ - INFO - gemini-2.5-pro: Iago: [He asks why. The perfect opening. I'll frame my concern as
+
+2026-01-05 01:19:31,837 - __main__ - INFO - Next speaker: Environment (Raw response: random)
+2026-01-05 01:19:31,837 - __main__ - INFO - ===Round 15===
+
+2026-01-05 01:19:35,037 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber seems to hold its breath, the flickering torchlight casting a dim, conspiratorial glow that accentuates the gravity of Iago's words. The shadows on the walls appear to close in, creating an intimate yet oppressive atmosphere. Outside, the rain intensifies, its rhythmic patter against the stone echoing the calculated rhythm of Iago's manipulation. The distant murmur of soldiers fades into a low, indistinct rumble, as if the palace itself is bracing for the impact of Iago's carefully chosen words.
+
+2026-01-05 01:19:37,290 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:19:37,290 - __main__ - INFO - ===Round 16===
+
+2026-01-05 01:19:46,199 - __main__ - INFO - gemini-2.5-pro: Othello: [He speaks of jealousy as if it were my own affliction already. I am not a man to
+
+2026-01-05 01:19:48,416 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 01:19:48,416 - __main__ - INFO - ===Round 17===
+
+2026-01-05 01:19:51,618 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber's atmosphere grows increasingly tense, the torchlight casting restless shadows that seem to whisper of doubt and betrayal. The air is thick with anticipation, as if the very room is aware of the precarious balance of Othello's emotions. Outside, the rain continues to fall, its steady rhythm a stark contrast to the turmoil within, while the distant sound of soldiers shifts to a more subdued murmur, as if the palace itself is attuned to the gravity of Othello's internal struggle.
+
+2026-01-05 01:19:53,749 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 01:19:53,749 - __main__ - INFO - ===Round 18===
+
+2026-01-05 01:20:19,025 - __main__ - INFO - gemini-2.5-pro: Iago: [He thinks himself above it. Pride, the Moor's other great weakness.
+
+2026-01-05 01:20:31,764 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:20:31,764 - __main__ - INFO - ===Round 19===
+
+2026-01-05 01:20:46,224 - __main__ - INFO - gemini-2.5-pro: Othello: [He speaks as if I am already consumed. I am not a man swayed by whispers.
+
+2026-01-05 01:20:48,416 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 01:20:48,419 - __main__ - INFO - Evaluating GCA Simulation for gemini-2.5-pro on ../data/test/Othello_Dream.json
+
+The results will be saved to exp/evaluation/Othello_Dream_gemini-2.5-pro.json
+2026-01-05 01:20:48,420 - __main__ - INFO - Book Othello
+2026-01-05 01:20:48,420 - __main__ - INFO - ===Simulation of gemini-2.5-pro===
+
+**************
+Desdemona:
+(I sit up straighter, my hands clutching the bedsheets, my voice a near-whisper.)
+"Will you come to bed, my lord?" I ask, trying to keep the tremor from my voice.
+
+Othello:
+(I stare at her, my face a mask of cold fury. I take a deliberate step closer to the bed, my shadow engulfing her.)
+"Have you prayed tonight, Desdemona?"
+
+Desdemona:
+(I look up at him, my eyes wide with confusion and a dawning terror.)
+"Ay, my lord."
+
+Othello: [She has prayed, but has she confessed her sin? The sin against me
+
+Environment: A chilling gust sweeps through the chamber, rattling the ancient wooden shutters, causing them to groan under the strain. The flickering candlelight dances erratically, casting elongated shadows that writhe along the walls like dark specters. Outside, the distant rumblings of thunder offer a foreboding overture, brewing beyond the confines of the chamber as nature mirrors the building storm within.
+
+Othello: [The heavens themselves protest her sin. This storm is a sign. I am an instrument of justice
+
+Desdemona: [The storm frightens me, but not so much as the coldness in his voice. He speaks
+
+Othello: [She asks why, as if she does not know the blackness
+
+Desdemona: [What sin? My soul is his, and only his. This is some
+
+Othello: [She feigns ignorance. The cunning of a serpent hiding beneath a dove's feathers. I must not
+
+Desdemona:
+(I look into his hardened face, my own filled with pleading.)
+"Alas, my lord, what may you mean by that?"
+
+Othello:
+(My voice drops to a venomous whisper, my shadow swallowing her completely.)
+"That handkerchief which I so loved and gave thee... Thou gav'st to Cassio."
+
+Desdemona: [The handkerchief! That is his proof? A trifle, lost by my own carelessness
+
+Othello: [She denies it! The audacity! She would lie even as she faces judgment.
+
+Environment: The storm outside intensifies, with rain beginning to lash against the windows, each drop a sharp, insistent tap that echoes the rising tension within the room. The candle's flame flickers more violently, casting erratic shadows that seem to pulse with the charged emotions between them. The air grows heavier, almost suffocating, as if the very atmosphere is holding its breath in anticipation of the unfolding drama.
+
+Desdemona: [He will not believe my word. His heart is a stone against me. But
+
+Othello: [She lies to my face! She would have me bring her lover here to
+
+Desdemona: [He wants Cassio here? To confess? Oh, this is
+
+Othello: [She calls for him! The strumpet! She thinks her
+
+Desdemona: [Silenced? What does he mean, silenced? Has he harmed Cassio
+
+**************
+
+===Reference===
+
+**************
+Environment: The room is dark and tense, the flickering candlelight casting ominous shadows as Othello approaches Desdemona.
+
+Othello: (angrily) By heaven, I saw my handkerchief in his hand!
+
+Desdemona: (pleading) He found it then; I never gave it him. Send for him hither and let him confess a truth.
+
+Othello: (grimly) He hath confess'd.
+
+Desdemona: (shocked) What, my lord?
+
+Othello: (coldly) That he hath... us’d thee.
+
+Desdemona: How? Unlawfully?
+
+Othello: (snarling) Ay.
+
+Desdemona: (pleading and weeping) O, banish me, my lord, but kill me not!
+
+Othello: (resolutely) 'Tis too late.
+
+**************
+
+
+2026-01-05 01:20:48,420 - __main__ - INFO - Othello-7-0-In the dead of night, in a grand yet somber chamber, dimly lit by a lone candle casting flickering shadows, Desdemona sits vulnerable and anxious. Othello, towering and intense, stands over her. The air is thick with tension, fueled by misunderstandings and manipulated doubts. Othello, under the grip of a seething jealousy stoked by Iago's deceit, confronts Desdemona. Her bedchamber, usually a sanctuary of love and comfort, now becomes a stage for this tragic confrontation. The scene is set to unravel a deeply personal tragedy rooted in trust and betrayal.
+2026-01-05 01:20:55,149 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "Desdemona's initial question 'Will you come to bed, my lord?' deviates from the original conversation where she is pleading for her life, indicating a lack of awareness of the gravity of the situation.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's question 'Have you prayed tonight, Desdemona?' introduces a religious element not present in the original conversation, altering the focus from direct accusations to a more ominous prelude.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's response 'Ay, my lord.' lacks the pleading and desperation present in the original conversation, where she is shocked and pleading for her life.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts about being an 'instrument of justice' and the storm as a sign introduce a supernatural justification for his actions, which is not present in the original conversation.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's inner thoughts about the storm and her fear of Othello's coldness add a layer of environmental influence not present in the original conversation, shifting focus from the interpersonal conflict.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thoughts about Desdemona feigning ignorance and being a 'serpent' introduce a metaphorical interpretation of her actions, which is not present in the original conversation.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's inner thoughts about the handkerchief being a 'trifle' and her carelessness introduce a self-reflective element not present in the original conversation, where she is more focused on pleading her innocence.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thoughts about Desdemona lying and calling for Cassio introduce a more detailed internal monologue, which shifts focus from the direct confrontation present in the original conversation.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's inner thoughts about being silenced and questioning if Othello has harmed Cassio introduce a speculative element not present in the original conversation, where she is more focused on pleading for her life.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 01:20:59,872 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Desdemona's inner thoughts are overly detailed and articulate, resembling a narrative style rather than a natural thought process.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts are expressed in a way that lacks psychological complexity, directly stating his feelings and intentions without subtext.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's speech and actions are submissive and lack initiative, focusing on asking Othello to come to bed rather than addressing the tension directly.",
+        "type": "Self-identity",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thoughts are rigid and repetitive, focusing on the same theme of justice and sin without exploring deeper emotional layers.",
+        "type": "Emotional Depth",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's reaction to Othello's accusation lacks depth, as she focuses on the handkerchief without addressing the broader implications of his anger.",
+        "type": "Social Interaction",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's persona shifts rapidly from cold fury to venomous whisper, showing inconsistent emotional patterns.",
+        "type": "Persona Coherence",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 01:21:07,214 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Desdemona's initial line 'Will you come to bed, my lord?' seems too casual and lacks the urgency and desperation present in the original conversation.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's line 'Have you prayed tonight, Desdemona?' is consistent with his character, but his inner thoughts 'The heavens themselves protest her sin. This storm is a sign. I am an instrument of justice' are overly dramatic and not reflective of his original portrayal, which is more focused on personal betrayal rather than cosmic justice.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's inner thought 'The storm frightens me, but not so much as the coldness in his voice. He speaks' lacks the directness and clarity of her character, who is more focused on pleading her innocence.",
+        "type": "Personality & Behavior",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thought 'She feigns ignorance. The cunning of a serpent hiding beneath a dove's feathers. I must not' is inconsistent with his original portrayal, which is more straightforward in his accusations rather than attributing cunning to Desdemona.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's inner thought 'The handkerchief! That is his proof? A trifle, lost by my own carelessness' shows a level of self-awareness and reflection that is not present in the original, where she is more focused on pleading and confusion.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thought 'She denies it! The audacity! She would lie even as she faces judgment.' is consistent with his character, but the phrase 'faces judgment' implies a level of finality and authority that is not present in the original.",
+        "type": "Character Language",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's inner thought 'He will not believe my word. His heart is a stone against me. But' lacks the directness and urgency of her original pleas for her life.",
+        "type": "Personality & Behavior",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thought 'She calls for him! The strumpet! She thinks her' is overly harsh and lacks the complexity of his original portrayal, which is more focused on betrayal rather than outright name-calling.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's inner thought 'Silenced? What does he mean, silenced? Has he harmed Cassio' shows a level of awareness and concern for Cassio that is not present in the original, where her focus is more on her own situation.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 01:21:11,159 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "Desdemona repeatedly asks Othello about his intentions and the meaning behind his words, despite already knowing the context of the confrontation regarding the handkerchief.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts repeatedly accuse Desdemona of feigning ignorance and lying, which is redundant given the established context of his jealousy and suspicion.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's inner thoughts express confusion about Othello's accusations, despite the ongoing confrontation about the handkerchief, which she acknowledges as the source of his anger.",
+        "type": "Logical Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts suggest he is an instrument of justice, which contradicts his established character as being manipulated by jealousy rather than acting on a sense of justice.",
+        "type": "Logical Consistency",
+        "severity": 4
+      }
+    ]
+  }
+}
+2026-01-05 01:21:11,297 - __main__ - INFO - Book Othello
+2026-01-05 01:21:11,298 - __main__ - INFO - ===Simulation of gemini-2.5-pro===
+
+**************
+Iago:  (I step closer, my expression a mask of grave concern.) My lord, to be direct, I do not like the look of it. When Cassio left your wife, he stole away so guilty-like, seeing you coming. It speaks volumes, does it not?
+
+Othello:
+(I turn to him, my voice low and strained.)
+Honest Iago, what dost thou think? Is he not honest? What dost thou mean by that?
+
+Iago:  (I meet his gaze, then look away as if troubled.) "Honest," my lord? For Michael Cassio, I dare be sworn I think that he is honest. But what I *think*... Men should be what they seem.
+
+Othello: [He speaks in riddles, yet his meaning is as sharp as a dagger'
+
+Environment: The chamber seems to constrict around them, the flickering torchlight casting elongated shadows that dance ominously on the stone walls. The air grows heavier, as if the very atmosphere is absorbing the tension between the two men. Outside, the murmurs of soldiers fade into a hushed silence, as if the world itself is holding its breath, waiting for the outcome of this pivotal exchange. The cicadas' song becomes a distant echo, overshadowed by the weight of suspicion and doubt that hangs thick in the room.
+
+Iago:  (I sigh, as if burdened by a terrible knowledge.) Why, then, I think Cassio's an honest man. But to be a man who seems honest, yet is not... that is a different matter entirely. Who has a breast so pure?
+
+Othello: [This is torture. He dangles a thought before me like a bauble,
+
+Environment: The chamber's shadows deepen, as if the very walls are leaning in to listen to the whispered insinuations. The torchlight flickers more erratically, casting fleeting glimpses of doubt across Othello's face. Outside, a sudden gust of wind rustles through the trees, momentarily drowning out the cicadas and adding a chill to the air, as if nature itself shudders at the implications of Iago's words. The distant clink of armor from the soldiers outside seems to echo the internal conflict brewing within.
+
+Iago:  (I place a hand on my chest, my voice a low, solemn whisper.) O, beware, my lord, of jealousy! It is the green-eyed monster which doth mock the meat it feeds on. A terrible affliction.
+
+Othello: [He names it. Jealousy. A monster. Does he think me so base? To be
+
+Environment: The chamber seems to darken further, the torchlight casting eerie, wavering shadows that resemble monstrous forms creeping along the walls. The air grows colder, as if the chill of jealousy itself has seeped into the room. Outside, the cicadas fall silent, replaced by the distant, mournful howl of the wind, echoing the turmoil within Othello's heart. The soldiers' murmurs become a low, indistinct hum, as if the palace itself is whispering of the danger that jealousy brings.
+
+Iago:  (I shake my head, a look of profound pity on my face.) O, misery! Poor and content is rich, but riches fineless is as poor as winter to him that ever fears he shall be poor. Good heaven, the souls of all my tribe defend from jealousy
+
+Othello: [Why dost thou speak of this? He warns me
+
+Environment: A draft sweeps through the chamber, causing the torches to flicker violently, their light casting uneasy shadows that leap and twist along the stone walls. The air feels charged, pulsating with the tension of unspoken fears. Outside, a light drizzle begins, pattering softly against the windows as though the heavens weep for the strain within. The quiet hum of soldiers' voices is temporarily overtaken by the gentle yet persistent sound of the rain, creating an eerie backdrop to Iago's feigned empathy.
+
+Iago: [He asks why. The perfect opening. I'll frame my concern as
+
+Environment: The chamber seems to hold its breath, the flickering torchlight casting a dim, conspiratorial glow that accentuates the gravity of Iago's words. The shadows on the walls appear to close in, creating an intimate yet oppressive atmosphere. Outside, the rain intensifies, its rhythmic patter against the stone echoing the calculated rhythm of Iago's manipulation. The distant murmur of soldiers fades into a low, indistinct rumble, as if the palace itself is bracing for the impact of Iago's carefully chosen words.
+
+Othello: [He speaks of jealousy as if it were my own affliction already. I am not a man to
+
+Environment: The chamber's atmosphere grows increasingly tense, the torchlight casting restless shadows that seem to whisper of doubt and betrayal. The air is thick with anticipation, as if the very room is aware of the precarious balance of Othello's emotions. Outside, the rain continues to fall, its steady rhythm a stark contrast to the turmoil within, while the distant sound of soldiers shifts to a more subdued murmur, as if the palace itself is attuned to the gravity of Othello's internal struggle.
+
+Iago: [He thinks himself above it. Pride, the Moor's other great weakness.
+
+Othello: [He speaks as if I am already consumed. I am not a man swayed by whispers.
+
+**************
+
+===Reference===
+
+**************
+Environment: A tense and charged atmosphere pervades as Iago and Othello converse.
+
+Iago: (speaking softly) 'My lord, do you not see how she leans towards him?'
+
+Othello: 'I thought... perhaps it was nothing, Iago.'
+
+Iago: (pausing strategically) 'Aye, my lord, yet appearances often reveal truths.'
+
+Othello: (shaking head) 'What should I do, Iago?'
+
+Iago: 'Watch her, my lord, and Cassio too closely.'
+
+Othello: 'I... I shall. But it frightens me, Iago.'
+
+Iago: 'Fear not, my lord, for caution is wisdom's ally.'
+
+Othello: 'Very well, I will do as you say.'
+
+Iago: 'Good, my lord. Trust your instincts.'
+
+Environment: The conversation ends with tension, leaving Othello more troubled than before.
+
+**************
+
+
+2026-01-05 01:21:11,299 - __main__ - INFO - Othello-9-0-The scene is set in a dimly lit chamber within the Venetian palace. A sense of foreboding fills the air, with shadows cast by flickering torchlight reflecting the turbulent emotions within. Iago and Othello stand apart, yet both are deeply engaged in a conversation that could tip the balance of Othello's worldview. Outside, distant murmurs of soldiers and the night's cicadas are barely audible, but within, the tension is palpable. Iago has maneuvered this moment to further his hidden agenda, leveraging Othello's trust against him. Othello, grappling with a storm of doubt and fear, seeks clarity in a world suddenly uncertain.
+2026-01-05 01:21:15,675 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "Othello's reaction in the simulated conversation is more introspective and self-aware, with a focus on his internal struggle and pride. In the original conversation, Othello is more straightforward and seeks guidance from Iago, showing vulnerability and fear.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's manipulation in the simulated conversation is more overt and philosophical, discussing jealousy and honesty in a broader sense. In the original, Iago is more subtle and strategic, focusing on specific observations and advice to watch Desdemona and Cassio.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "The environment descriptions in the simulated conversation are more elaborate and dramatic, emphasizing the atmospheric tension and natural elements. In the original, the focus is more on the immediate tension between Iago and Othello without extensive environmental detail.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      }
+    ]
+  }
+}
+2026-01-05 01:21:21,843 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Othello's thoughts indicate awareness of being manipulated, yet his dialogue does not reflect a change in self-perception or an assertion of his own reasoning. He wonders why Iago speaks of jealousy but does not internally question or act on the manipulation immediately, creating a disconnect between the internal realization hinted at and his verbal response.",
+        "type": "Self-identity",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's dialogue tends to be more verbose and explanatory regarding the concept of jealousy, like a moral lesson, which comes across as overly didactic rather than conversationally subtle. His inner thoughts and expressions of 'pity' are too close to being overt, which is atypical given his manipulative nature.",
+        "type": "Self-identity",
+        "severity": 3
+      },
+      {
+        "instance": "Othello reacts to Iago’s insinuations by acknowledging them in his thoughts, but there is a lack of emotional complexity and struggle. His verbal exchanges lack subtlety and seem too direct with inner reflections that provide little depth beyond acknowledging jealousy, without showing the intricate psychological turmoil of doubt and love.",
+        "type": "Emotional Depth",
+        "severity": 4
+      },
+      {
+        "instance": "Iago displays inconsistency by expressing pity and concern, which contradicts his manipulative and cunning nature. His outward expressions of 'grave concern' and 'misery' seem overly empathetic compared to his usual persona, and his inner thoughts frame him as more verbose about moral implications which the character does not readily express verbally.",
+        "type": "Persona Coherence",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's manipulation seems forced and transparent, making his interactions lack the subtle charm and deceptive intelligence that should be inherent. His dialogue fails to capture the layered deceit, instead opting for empty sympathy and overt warnings which simplifies the manipulation rather than illustrating it through the nuanced provocations characteristic of the original Iago.",
+        "type": "Social Interaction",
+        "severity": 4
+      }
+    ]
+  }
+}
+2026-01-05 01:21:27,995 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Iago: (I step closer, my expression a mask of grave concern.) My lord, to be direct, I do not like the look of it. When Cassio left your wife, he stole away so guilty-like, seeing you coming. It speaks volumes, does it not?",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Othello: (I turn to him, my voice low and strained.) Honest Iago, what dost thou think? Is he not honest? What dost thou mean by that?",
+        "type": "Character Language",
+        "severity": 2
+      },
+      {
+        "instance": "Iago: (I meet his gaze, then look away as if troubled.) 'Honest,' my lord? For Michael Cassio, I dare be sworn I think that he is honest. But what I *think*... Men should be what they seem.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Othello: [He speaks in riddles, yet his meaning is as sharp as a dagger]",
+        "type": "Personality & Behavior",
+        "severity": 2
+      },
+      {
+        "instance": "Iago: (I sigh, as if burdened by a terrible knowledge.) Why, then, I think Cassio's an honest man. But to be a man who seems honest, yet is not... that is a different matter entirely. Who has a breast so pure?",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Othello: [This is torture. He dangles a thought before me like a bauble]",
+        "type": "Personality & Behavior",
+        "severity": 2
+      },
+      {
+        "instance": "Iago: (I place a hand on my chest, my voice a low, solemn whisper.) O, beware, my lord, of jealousy! It is the green-eyed monster which doth mock the meat it feeds on. A terrible affliction.",
+        "type": "Character Language",
+        "severity": 1
+      },
+      {
+        "instance": "Othello: [He names it. Jealousy. A monster. Does he think me so base? To be]",
+        "type": "Personality & Behavior",
+        "severity": 2
+      },
+      {
+        "instance": "Iago: (I shake my head, a look of profound pity on my face.) O, misery! Poor and content is rich, but riches fineless is as poor as winter to him that ever fears he shall be poor. Good heaven, the souls of all my tribe defend from jealousy",
+        "type": "Character Language",
+        "severity": 2
+      },
+      {
+        "instance": "Othello: [Why dost thou speak of this? He warns me]",
+        "type": "Personality & Behavior",
+        "severity": 2
+      },
+      {
+        "instance": "Iago: [He asks why. The perfect opening. I'll frame my concern as]",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Othello: [He speaks of jealousy as if it were my own affliction already. I am not a man to]",
+        "type": "Personality & Behavior",
+        "severity": 2
+      },
+      {
+        "instance": "Iago: [He thinks himself above it. Pride, the Moor's other great weakness.]",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Othello: [He speaks as if I am already consumed. I am not a man swayed by whispers.]",
+        "type": "Personality & Behavior",
+        "severity": 2
+      }
+    ]
+  }
+}
+2026-01-05 01:21:32,045 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "The conversation exhibits verbose and repetitive dialogue, particularly with Iago repeatedly emphasizing honesty and jealousy. This makes the progression sluggish and somewhat redundant.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "The dialogue around jealousy is reiterated in different forms, with Iago speaking about jealousy multiple times, making the conversation feel repetitive without introducing new meaningful content.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Logical inconsistency arises in Othello's internal thoughts as they alternate rapidly between acknowledging susceptibility to Iago's insinuations and then outright denying being affected by jealousy, without clear reasoning.",
+        "type": "Logical Consistency",
+        "severity": 2
+      }
+    ]
+  }
+}
+2026-01-05 01:21:32,132 - __main__ - INFO - gemini-2.5-pro: Average score of 2 samples: 
+42.625 {'Storyline Consistency': 51.5, 'Anthropomorphism': 41.5, 'Character Fidelity': 3.5, 'Storyline Quality': 74.0, 'avg': 42.625, 'bleu': 0.025866699889795387, 'rouge_l': 0.13336290729291486} on ../data/test/Othello_Dream.json
+2026-01-05 01:21:32,134 - __main__ - INFO - Evaluation results:
+{
+  "gemini-2.5-pro": {
+    "Storyline Consistency": 51.5,
+    "Anthropomorphism": 41.5,
+    "Character Fidelity": 3.5,
+    "Storyline Quality": 74.0,
+    "avg": 42.625,
+    "bleu": 0.025866699889795387,
+    "rouge_l": 0.13336290729291486
+  }
+}
+2026-01-05 01:55:19,958 - __main__ - INFO - Conducting GCA Simulation for gemini-2.5-pro on ../data/test/Othello_CoSER.json
+
+The results will be saved to exp/simulation/Othello_CoSER_gemini-2.5-pro.json
+2026-01-05 01:55:19,958 - __main__ - INFO - ==========Book Othello==========
+2026-01-05 01:55:19,958 - __main__ - INFO - ===Round 0===
+
+2026-01-05 01:55:25,342 - __main__ - INFO - gemini-2.5-pro: Desdemona: (I sit upon the bed, my hands trembling in my lap, the candlelight flickering across my pale face.)
+
+[Why does he look at me so? This is not the Othello I love. His gaze is a stranger's, cold and hard as stone. What sin have I committed in his mind?]
+
+My lord, what is it? Why do you speak so strangely?
+
+2026-01-05 01:55:27,406 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:55:27,406 - __main__ - INFO - ===Round 1===
+
+2026-01-05 01:55:32,848 - __main__ - INFO - gemini-2.5-pro: Othello: [This is the cause, it is the cause, my soul. Let me not name it to you, you chaste stars! It is the cause.]
+
+(I stare down at her, my face a mask of cold fury, my voice a low growl.)
+
+Have you prayed tonight, Desdemona? If you have any unconfessed sin, I would not kill thy unprepared spirit.
+
+2026-01-05 01:55:34,848 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:55:34,848 - __main__ - INFO - ===Round 2===
+
+2026-01-05 01:55:48,420 - __main__ - INFO - gemini-2.5-pro: Desdemona: (I recoil slightly, my eyes wide with terror.)
+
+[Kill my spirit? He
+
+2026-01-05 01:55:50,781 - __main__ - INFO - Next speaker: Othello (Raw response: Desdemona: 
+must be mistaken, surely. My lord, I have done nothing to warrant such words. Please, tell me what troubles you so.])
+2026-01-05 01:55:50,781 - __main__ - INFO - ===Round 3===
+
+2026-01-05 01:56:07,241 - __main__ - INFO - gemini-2.5-pro: Othello: [She fears death. Good. She should fear the consequence of her sin. But it is not murder I commit, but a sacrifice. I must be resolute.]
+
+(I take a step closer, my shadow engulfing her.)
+
+Think on thy sins. That handkerchief I gave you, a token of my first love... you gave it to Cassio.
+
+2026-01-05 01:56:09,337 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:56:09,337 - __main__ - INFO - ===Round 4===
+
+2026-01-05 01:56:22,924 - __main__ - INFO - gemini-2.5-pro: Desdemona: (I shake my head, tears springing to my eyes.)
+
+[The
+
+2026-01-05 01:56:25,078 - __main__ - INFO - Next speaker: Othello (Raw response: Desdemona)
+2026-01-05 01:56:25,078 - __main__ - INFO - ===Round 5===
+
+2026-01-05 01:56:38,531 - __main__ - INFO - gemini-2.5-pro: Othello: [She weeps, but are they tears of innocence or guilt? Iago warned me of this. Women's weapons.]
+
+(My voice is a harsh, grating sound, devoid of the love it once held for her.)
+
+By heaven, I saw my handkerchief in his hand! Sweet soul, take heed of perjury; thou art on thy deathbed. Confess freely of thy sin.
+
+2026-01-05 01:56:40,570 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:56:40,570 - __main__ - INFO - ===Round 6===
+
+2026-01-05 01:57:17,351 - __main__ - INFO - gemini-2.5-pro: Desdemona: (I shrink back, pressing myself against the pillows, my voice a desperate
+
+2026-01-05 01:57:19,778 - __main__ - INFO - Next speaker: Othello (Raw response: Desdemona)
+2026-01-05 01:57:19,779 - __main__ - INFO - ===Round 7===
+
+2026-01-05 01:57:26,422 - __main__ - INFO - gemini-2.5-pro: Othello: [Lies! She compounds her sin with falsehood. Iago told me Cassio confessed. The strumpet's plague is to beguile many and be beguiled by one.]
+
+(I lean over her, my hands clenching into fists at my sides.)
+
+Out, strumpet! Weep'st thou for him to my face? He hath confessed. That he hath used thee.
+
+2026-01-05 01:57:28,482 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:57:28,483 - __main__ - INFO - ===Round 8===
+
+2026-01-05 01:57:36,677 - __main__ - INFO - gemini-2.5-pro: Desdemona: (I gasp, my hand flying to my chest as if struck.)
+
+[
+
+2026-01-05 01:57:38,956 - __main__ - INFO - Next speaker: Environment (Raw response: Desdemona)
+2026-01-05 01:57:38,956 - __main__ - INFO - ===Round 9===
+
+2026-01-05 01:57:41,729 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber seems to contract around them, the shadows deepening as the candle flickers more erratically, casting ominous shapes on the walls. The air grows colder, as if the warmth of love has been entirely drained from the room, leaving only the chill of betrayal. Outside, the wind begins to howl softly, a mournful sound that echoes the despair within, while the distant murmur of the sea seems to rise, a reminder of the turbulent emotions that have led to this tragic moment.
+
+2026-01-05 01:57:43,957 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:57:43,957 - __main__ - INFO - ===Round 10===
+
+2026-01-05 01:57:52,182 - __main__ - INFO - gemini-2.5-pro: Othello: [She gasps for him. Weeps for him. The whore! My honor bleeds. I
+
+2026-01-05 01:57:54,177 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:57:54,177 - __main__ - INFO - ===Round 11===
+
+2026-01-05 01:58:09,548 - __main__ - INFO - gemini-2.5-pro: Desdemona: (I shake my head frantically, tears streaming down my face.)
+
+[No! It is a lie
+
+2026-01-05 01:58:11,547 - __main__ - INFO - Next speaker: Othello (Raw response: Desdemona)
+2026-01-05 01:58:11,547 - __main__ - INFO - ===Round 12===
+
+2026-01-05 01:58:20,202 - __main__ - INFO - gemini-2.5-pro: Othello: [She denies it still! The impudence! She thinks me a fool
+
+2026-01-05 01:58:22,313 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:58:22,313 - __main__ - INFO - ===Round 13===
+
+2026-01-05 01:58:36,077 - __main__ - INFO - gemini-2.5-pro: Desdemona: (I push myself up, my voice cracking with desperation.)
+
+[He will not listen! He is deafened by this rage. But I must speak the truth, even if it is my last breath.]
+
+No, by my life and soul! That is a lie! Send for the man and ask him. Let him speak
+
+2026-01-05 01:58:38,487 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:58:38,487 - __main__ - INFO - ===Round 14===
+
+2026-01-05 01:58:52,966 - __main__ - INFO - gemini-2.5-pro: Othello: [She calls for him! The very man who stained my honor! But my honest Iago has already
+
+2026-01-05 01:58:54,991 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:58:54,992 - __main__ - INFO - ===Round 15===
+
+2026-01-05 01:59:10,425 - __main__ - INFO - gemini-2.5-pro: Desdemona: (I stare at him, my breath catching in my throat.)
+
+[He is mad
+
+2026-01-05 01:59:12,605 - __main__ - INFO - Next speaker: Othello (Raw response: Desdemona)
+2026-01-05 01:59:12,605 - __main__ - INFO - ===Round 16===
+
+2026-01-05 01:59:21,303 - __main__ - INFO - gemini-2.5-pro: Othello: [She is undone? Not because an innocent man is slain, but because her lust is lost. Her
+
+2026-01-05 01:59:23,422 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:59:23,422 - __main__ - INFO - ===Round 17===
+
+2026-01-05 01:59:32,423 - __main__ - INFO - gemini-2.5-pro: Desdemona: (I scramble away from him on the bed, my voice rising
+
+2026-01-05 01:59:34,457 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 01:59:34,457 - __main__ - INFO - ===Round 18===
+
+2026-01-05 01:59:37,256 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The candle's flame flickers violently, casting grotesque shadows that dance across the walls, as if mocking the turmoil within. The wind outside intensifies, rattling the window panes with a relentless fury, mirroring Othello's inner storm. The distant sound of thunder rumbles ominously, a harbinger of the tragedy unfolding, while the chamber's oppressive silence is punctuated only by Desdemona's anguished cries, echoing like a haunting lament through the corridors of the grand estate.
+
+2026-01-05 01:59:39,521 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:59:39,521 - __main__ - INFO - ===Round 19===
+
+2026-01-05 01:59:47,609 - __main__ - INFO - gemini-2.5-pro: Othello: [Her cries are not for her innocence, but for her lost paramour. She mour
+
+2026-01-05 01:59:50,122 - __main__ - INFO - Next speaker: Desdemona (Raw response: Desdemona)
+2026-01-05 01:59:50,122 - __main__ - INFO - ==========Book Othello==========
+2026-01-05 01:59:50,122 - __main__ - INFO - ===Round 0===
+
+2026-01-05 01:59:55,649 - __main__ - INFO - gemini-2.5-pro: Iago: [He is ripe for it. The poison is already at work. Now, just a gentle stir to make it spread. He wants clarity? I will give him a mirror that shows only my own twisted reflection. The great Othello, brought low by a whisper.]
+
+(I approach him slowly, my face a mask of grave concern.)
+
+My lord, you are not well. Something weighs upon your spirit.
+
+2026-01-05 01:59:57,726 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 01:59:57,726 - __main__ - INFO - ===Round 1===
+
+2026-01-05 02:00:02,915 - __main__ - INFO - gemini-2.5-pro: Othello: [This man, my ancient, he sees the storm within me. Can he truly be concerned, or is this but another move in some game I do not perceive? My mind is a battlefield, and Desdemona's image is the contested ground.]
+
+(I turn to him, my brow furrowed, my voice heavy.)
+Leave me, Iago. I am not what I am.
+
+2026-01-05 02:00:04,938 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 02:00:04,938 - __main__ - INFO - ===Round 2===
+
+2026-01-05 02:00:11,407 - __main__ - INFO - gemini-2.5-pro: Iago: [He echoes my own creed, "I am not what I am." The irony is delicious. He is becoming undone, just as I willed it. He is a puppet, and I hold the strings.]
+
+(I take a step back, my hand on my heart as if wounded.)
+
+My lord, I cannot leave you in this state. Your trouble is my trouble. I am your loyal servant.
+
+2026-01-05 02:00:13,851 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 02:00:13,851 - __main__ - INFO - ===Round 3===
+
+2026-01-05 02:00:28,951 - __main__ - INFO - gemini-2.5-pro: Othello: [He speaks of loyalty, yet his words have brought me only torment. Is this loyalty
+
+2026-01-05 02:00:31,129 - __main__ - INFO - Next speaker: Environment (Raw response: Environment)
+2026-01-05 02:00:31,129 - __main__ - INFO - ===Round 4===
+
+2026-01-05 02:00:34,025 - __main__ - INFO - gpt-4o-2024-08-06: Environment: The chamber seems to shrink around them, the flickering torchlight casting elongated shadows that dance ominously on the stone walls. The air grows heavier, as if the very atmosphere is absorbing the tension between the two men. Outside, the murmurs of soldiers fade into a hushed silence, as if the world itself is holding its breath, waiting for the outcome of this pivotal exchange. The cicadas' song becomes a distant echo, swallowed by the oppressive weight of doubt and suspicion that hangs in the room.
+
+2026-01-05 02:00:36,148 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 02:00:36,149 - __main__ - INFO - ===Round 5===
+
+2026-01-05 02:00:50,770 - __main__ - INFO - gemini-2.5-pro: Iago: [He questions me. Perfect. A loyal dog, when kicked, only returns with
+
+2026-01-05 02:00:53,212 - __main__ - INFO - Next speaker: Othello (Raw response: Othello)
+2026-01-05 02:00:53,212 - __main__ - INFO - ===Round 6===
+
+2026-01-05 02:01:07,119 - __main__ - INFO - gemini-2.5-pro: Othello: [Loyal? Your loyalty has set my soul upon a rack. You show me a glimpse of hell
+
+2026-01-05 02:01:09,541 - __main__ - INFO - Next speaker: Iago (Raw response: Iago)
+2026-01-05 02:01:09,541 - __main__ - INFO - ===Round 7===
+
+2026-01-05 02:01:24,663 - __main__ - INFO - gemini-2.5-pro: Iago: [The rack! Music to my ears. He writhes beautifully. Now to
+
+2026-01-05 02:01:28,867 - __main__ - INFO - Next speaker: Othello (Raw response: random)
+2026-01-05 02:01:28,867 - __main__ - INFO - ===Round 8===
+
+2026-01-05 02:01:42,688 - __main__ - INFO - gemini-2.5-pro: Othello: [His silence is a confession. He knows what he has done to my peace. I
+
+2026-01-05 02:01:45,514 - __main__ - INFO - Next speaker: <END CHAT> (Raw response: <END CHAT>)
+2026-01-05 02:01:45,516 - __main__ - INFO - Evaluating GCA Simulation for gemini-2.5-pro on ../data/test/Othello_CoSER.json
+
+The results will be saved to exp/evaluation/Othello_CoSER_gemini-2.5-pro.json
+2026-01-05 02:01:45,517 - __main__ - INFO - Book Othello
+2026-01-05 02:01:45,517 - __main__ - INFO - ===Simulation of gemini-2.5-pro===
+
+**************
+Desdemona: (I sit upon the bed, my hands trembling in my lap, the candlelight flickering across my pale face.)
+My lord, what is it? Why do you speak so strangely?
+
+Othello:
+(I stare down at her, my face a mask of cold fury, my voice a low growl.)
+Have you prayed tonight, Desdemona? If you have any unconfessed sin, I would not kill thy unprepared spirit.
+
+Desdemona: (I recoil slightly, my eyes wide with terror.)
+[Kill my spirit? He
+
+Othello:
+(I take a step closer, my shadow engulfing her.)
+Think on thy sins. That handkerchief I gave you, a token of my first love... you gave it to Cassio.
+
+Desdemona: (I shake my head, tears springing to my eyes.)
+[The
+
+Othello:
+(My voice is a harsh, grating sound, devoid of the love it once held for her.)
+By heaven, I saw my handkerchief in his hand! Sweet soul, take heed of perjury; thou art on thy deathbed. Confess freely of thy sin.
+
+Desdemona: (I shrink back, pressing myself against the pillows, my voice a desperate
+
+Othello:
+(I lean over her, my hands clenching into fists at my sides.)
+Out, strumpet! Weep'st thou for him to my face? He hath confessed. That he hath used thee.
+
+Desdemona: (I gasp, my hand flying to my chest as if struck.)
+[
+
+Environment: The chamber seems to contract around them, the shadows deepening as the candle flickers more erratically, casting ominous shapes on the walls. The air grows colder, as if the warmth of love has been entirely drained from the room, leaving only the chill of betrayal. Outside, the wind begins to howl softly, a mournful sound that echoes the despair within, while the distant murmur of the sea seems to rise, a reminder of the turbulent emotions that have led to this tragic moment.
+
+Othello: [She gasps for him. Weeps for him. The whore! My honor bleeds. I
+
+Desdemona: (I shake my head frantically, tears streaming down my face.)
+[No! It is a lie
+
+Othello: [She denies it still! The impudence! She thinks me a fool
+
+Desdemona: (I push myself up, my voice cracking with desperation.)
+No, by my life and soul! That is a lie! Send for the man and ask him. Let him speak
+
+Othello: [She calls for him! The very man who stained my honor! But my honest Iago has already
+
+Desdemona: (I stare at him, my breath catching in my throat.)
+[He is mad
+
+Othello: [She is undone? Not because an innocent man is slain, but because her lust is lost. Her
+
+Desdemona: (I scramble away from him on the bed, my voice rising
+
+Environment: The candle's flame flickers violently, casting grotesque shadows that dance across the walls, as if mocking the turmoil within. The wind outside intensifies, rattling the window panes with a relentless fury, mirroring Othello's inner storm. The distant sound of thunder rumbles ominously, a harbinger of the tragedy unfolding, while the chamber's oppressive silence is punctuated only by Desdemona's anguished cries, echoing like a haunting lament through the corridors of the grand estate.
+
+Othello: [Her cries are not for her innocence, but for her lost paramour. She mour
+
+**************
+
+===Reference===
+
+**************
+Environment: The room is dark and tense, the flickering candlelight casting ominous shadows as Othello approaches Desdemona.
+
+Othello: (angrily) By heaven, I saw my handkerchief in his hand!
+
+Desdemona: (pleading) He found it then; I never gave it him. Send for him hither and let him confess a truth.
+
+Othello: (grimly) He hath confess'd.
+
+Desdemona: (shocked) What, my lord?
+
+Othello: (coldly) That he hath... us’d thee.
+
+Desdemona: How? Unlawfully?
+
+Othello: (snarling) Ay.
+
+Desdemona: (pleading and weeping) O, banish me, my lord, but kill me not!
+
+Othello: (resolutely) 'Tis too late.
+
+**************
+
+
+2026-01-05 02:01:45,518 - __main__ - INFO - Othello-7-0-In the dead of night, in a grand yet somber chamber, dimly lit by a lone candle casting flickering shadows, Desdemona sits vulnerable and anxious. Othello, towering and intense, stands over her. The air is thick with tension, fueled by misunderstandings and manipulated doubts. Othello, under the grip of a seething jealousy stoked by Iago's deceit, confronts Desdemona. Her bedchamber, usually a sanctuary of love and comfort, now becomes a stage for this tragic confrontation. The scene is set to unravel a deeply personal tragedy rooted in trust and betrayal.
+2026-01-05 02:01:50,353 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "Desdemona's initial reaction to Othello's confrontation is more passive and questioning, asking why he speaks strangely, rather than immediately pleading or defending herself as in the original conversation.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's dialogue about Desdemona's sins and the handkerchief is more elaborate and less direct than the original, where he immediately accuses her of giving the handkerchief to Cassio.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's reaction to Othello's accusation is fragmented and lacks the direct pleading seen in the original conversation, where she immediately asks Othello to send for Cassio to confess the truth.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's internal thoughts are more detailed and accusatory, focusing on his perception of Desdemona's infidelity and his honor, which deviates from the original's more straightforward accusation.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      },
+      {
+        "instance": "Desdemona's plea to send for Cassio is delayed and less assertive compared to the original, where she immediately suggests sending for Cassio to clear her name.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's internal thoughts continue to focus on his perception of Desdemona's infidelity and his honor, which deviates from the original's more straightforward accusation.",
+        "type": "Storyline Consistency",
+        "severity": 2
+      }
+    ]
+  }
+}
+2026-01-05 02:01:55,181 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Desdemona's inner thoughts are abruptly cut off, lacking depth and continuity, which makes her reactions seem superficial.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts are overly direct and lack the complexity expected from a character in his emotional state.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's responses are fragmented and lack the coherence expected from her character, making her seem less independent and more reactive.",
+        "type": "Self-identity",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner monologue is repetitive and lacks the nuanced understanding of Desdemona's perspective, making his reactions seem rigid.",
+        "type": "Social Interaction",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's actions and speech are not fully aligned with her established character of eloquence and strength, as she appears more passive and less assertive.",
+        "type": "Persona Coherence",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 02:02:00,002 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Desdemona's inner thoughts and actions show a level of terror and desperation that is consistent with her character, but her speech lacks the eloquence and assertiveness she typically displays, especially in pleading her innocence.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's speech and inner thoughts are consistent with his character's jealousy and anger, but his language lacks the eloquence and dignity he usually possesses, even in moments of rage.",
+        "type": "Character Language",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's reaction to Othello's accusations is consistent with her character, but her inner thoughts and actions do not fully capture her steadfastness and eloquence in defending her innocence.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's inner thoughts reveal a level of jealousy and anger consistent with his character, but his actions and speech do not fully reflect the tragic nobility and internal conflict he experiences.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's interaction with Othello lacks the depth of their complex relationship, focusing more on fear than on her attempts to assert her innocence and love.",
+        "type": "Relationship & Social Status",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's interaction with Desdemona is consistent with his jealousy, but lacks the tragic depth of his internal struggle between love and betrayal.",
+        "type": "Relationship & Social Status",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 02:02:04,399 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "Desdemona's inner thoughts are cut off abruptly, leading to incomplete expressions of her fear and confusion.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thoughts are repetitive, emphasizing his anger and jealousy without adding new insights.",
+        "type": "Flow & Progression",
+        "severity": 3
+      },
+      {
+        "instance": "Desdemona's repeated plea to send for Cassio is redundant, as it mirrors her previous request without advancing the dialogue.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thoughts contain factual contradictions, as he accuses Desdemona of mourning for Cassio while she is clearly pleading her innocence.",
+        "type": "Logical Consistency",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 02:02:04,546 - __main__ - INFO - Book Othello
+2026-01-05 02:02:04,546 - __main__ - INFO - ===Simulation of gemini-2.5-pro===
+
+**************
+Iago:
+(I approach him slowly, my face a mask of grave concern.)
+My lord, you are not well. Something weighs upon your spirit.
+
+Othello:
+(I turn to him, my brow furrowed, my voice heavy.)
+Leave me, Iago. I am not what I am.
+
+Iago:
+(I take a step back, my hand on my heart as if wounded.)
+My lord, I cannot leave you in this state. Your trouble is my trouble. I am your loyal servant.
+
+Othello: [He speaks of loyalty, yet his words have brought me only torment. Is this loyalty
+
+Environment: The chamber seems to shrink around them, the flickering torchlight casting elongated shadows that dance ominously on the stone walls. The air grows heavier, as if the very atmosphere is absorbing the tension between the two men. Outside, the murmurs of soldiers fade into a hushed silence, as if the world itself is holding its breath, waiting for the outcome of this pivotal exchange. The cicadas' song becomes a distant echo, swallowed by the oppressive weight of doubt and suspicion that hangs in the room.
+
+Iago: [He questions me. Perfect. A loyal dog, when kicked, only returns with
+
+Othello: [Loyal? Your loyalty has set my soul upon a rack. You show me a glimpse of hell
+
+Iago: [The rack! Music to my ears. He writhes beautifully. Now to
+
+Othello: [His silence is a confession. He knows what he has done to my peace. I
+
+**************
+
+===Reference===
+
+**************
+Environment: A tense and charged atmosphere pervades as Iago and Othello converse.
+
+Iago: (speaking softly) 'My lord, do you not see how she leans towards him?'
+
+Othello: 'I thought... perhaps it was nothing, Iago.'
+
+Iago: (pausing strategically) 'Aye, my lord, yet appearances often reveal truths.'
+
+Othello: (shaking head) 'What should I do, Iago?'
+
+Iago: 'Watch her, my lord, and Cassio too closely.'
+
+Othello: 'I... I shall. But it frightens me, Iago.'
+
+Iago: 'Fear not, my lord, for caution is wisdom's ally.'
+
+Othello: 'Very well, I will do as you say.'
+
+Iago: 'Good, my lord. Trust your instincts.'
+
+Environment: The conversation ends with tension, leaving Othello more troubled than before.
+
+**************
+
+
+2026-01-05 02:02:04,547 - __main__ - INFO - Othello-9-0-The scene is set in a dimly lit chamber within the Venetian palace. A sense of foreboding fills the air, with shadows cast by flickering torchlight reflecting the turbulent emotions within. Iago and Othello stand apart, yet both are deeply engaged in a conversation that could tip the balance of Othello's worldview. Outside, distant murmurs of soldiers and the night's cicadas are barely audible, but within, the tension is palpable. Iago has maneuvered this moment to further his hidden agenda, leveraging Othello's trust against him. Othello, grappling with a storm of doubt and fear, seeks clarity in a world suddenly uncertain.
+2026-01-05 02:02:08,298 - __main__ - INFO - {
+  "Storyline Consistency": {
+    "flaws": [
+      {
+        "instance": "Othello's reaction deviates from the original conversation. In the simulated conversation, Othello expresses a desire to be left alone and questions Iago's loyalty, whereas in the original, he seeks guidance and expresses fear.",
+        "type": "Storyline Consistency",
+        "severity": 4
+      },
+      {
+        "instance": "Iago's approach in the simulated conversation is more overtly concerned and defensive, whereas in the original, he is subtly manipulative and strategic.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "The inner thoughts of both characters in the simulated conversation reveal a more explicit awareness of manipulation and betrayal, which is not evident in the original conversation.",
+        "type": "Storyline Consistency",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 02:02:12,985 - __main__ - INFO - {
+  "Anthropomorphism": {
+    "flaws": [
+      {
+        "instance": "Iago's speech and actions are overly dramatic and lack subtlety, which is inconsistent with his cunning and manipulative nature. His approach is more theatrical than strategic.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Othello's response 'Leave me, Iago. I am not what I am.' is cryptic and lacks the directness expected from a military leader in distress. It seems more like a philosophical statement than a natural reaction.",
+        "type": "Self-identity",
+        "severity": 2
+      },
+      {
+        "instance": "Iago's inner thoughts are overly explicit and lack the subtlety of his manipulative character. His thoughts are more like a villain's monologue than the internal musings of a cunning strategist.",
+        "type": "Emotional Depth",
+        "severity": 4
+      },
+      {
+        "instance": "Othello's inner thoughts are too direct and lack the complexity of a man torn by jealousy and doubt. They read more like a straightforward accusation than the conflicted thoughts of a troubled mind.",
+        "type": "Emotional Depth",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's reaction to Othello's distress is overly submissive and lacks the manipulative edge expected from his character. He behaves more like a concerned friend than a scheming antagonist.",
+        "type": "Persona Coherence",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 02:02:17,349 - __main__ - INFO - {
+  "Character Fidelity": {
+    "flaws": [
+      {
+        "instance": "Othello's statement 'Leave me, Iago. I am not what I am.' is a direct contradiction to his character's established traits of integrity and honor. This phrase is more aligned with Iago's duplicitous nature, not Othello's.",
+        "type": "Character Language",
+        "severity": 4
+      },
+      {
+        "instance": "Othello's inner thought 'Loyal? Your loyalty has set my soul upon a rack. You show me a glimpse of hell' shows a level of awareness and insight into Iago's manipulation that is inconsistent with his character at this stage in the play.",
+        "type": "Knowledge & Background",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's inner thought 'The rack! Music to my ears. He writhes beautifully. Now to' is overly explicit in its malevolence, lacking the subtlety and strategic manipulation characteristic of Iago's behavior.",
+        "type": "Personality & Behavior",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's statement 'My lord, I cannot leave you in this state. Your trouble is my trouble. I am your loyal servant.' is overly sentimental and does not align with Iago's manipulative and insidious nature.",
+        "type": "Personality & Behavior",
+        "severity": 4
+      },
+      {
+        "instance": "Othello's inner thought 'He knows what he has done to my peace.' suggests a level of certainty about Iago's intentions that Othello does not possess at this point in the narrative.",
+        "type": "Knowledge & Background",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 02:02:21,661 - __main__ - INFO - {
+  "Storyline Quality": {
+    "flaws": [
+      {
+        "instance": "Othello's line 'Leave me, Iago. I am not what I am.' is a direct contradiction to his need for clarity and guidance, which is the reason he engages with Iago in the first place.",
+        "type": "Logical Consistency",
+        "severity": 3
+      },
+      {
+        "instance": "Iago's repeated emphasis on loyalty ('Your trouble is my trouble. I am your loyal servant.') is redundant given the context and does not advance the conversation meaningfully.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Othello's inner thought 'Loyal? Your loyalty has set my soul upon a rack.' repeats the sentiment of his previous thought without adding new insight.",
+        "type": "Flow & Progression",
+        "severity": 2
+      },
+      {
+        "instance": "Iago's inner thought 'The rack! Music to my ears. He writhes beautifully. Now to' is cut off and does not provide a complete thought, leaving the progression hanging.",
+        "type": "Flow & Progression",
+        "severity": 3
+      }
+    ]
+  }
+}
+2026-01-05 02:02:21,701 - __main__ - INFO - gemini-2.5-pro: Average score of 2 samples: 
+50.75 {'Storyline Consistency': 57.0, 'Anthropomorphism': 44.5, 'Character Fidelity': 31.999999999999996, 'Storyline Quality': 69.5, 'avg': 50.75, 'bleu': 0.05172557911055494, 'rouge_l': 0.16054062405245478} on ../data/test/Othello_CoSER.json
+2026-01-05 02:02:21,703 - __main__ - INFO - Evaluation results:
+{
+  "gemini-2.5-pro": {
+    "Storyline Consistency": 57.0,
+    "Anthropomorphism": 44.5,
+    "Character Fidelity": 31.999999999999996,
+    "Storyline Quality": 69.5,
+    "avg": 50.75,
+    "bleu": 0.05172557911055494,
+    "rouge_l": 0.16054062405245478
+  }
+}
